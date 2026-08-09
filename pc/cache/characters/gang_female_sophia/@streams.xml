@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="sophia.ccmesh_pc">sophia.ccmesh_pc</entry>
+  <entry name="sophia.gcmesh_pc">sophia.gcmesh_pc</entry>
+  <entry name="sophia.cpeg_pc">sophia.cpeg_pc</entry>
+  <entry name="sophia.gpeg_pc">sophia.gpeg_pc</entry>
+  <entry name="sophia.rig_pc">sophia.rig_pc</entry>
+  <entry name="sophia_head.cpeg_pc">sophia_head.cpeg_pc</entry>
+  <entry name="sophia_head.gpeg_pc">sophia_head.gpeg_pc</entry>
+  <entry name="sophia_head.cmorph_pc">sophia_head.cmorph_pc</entry>
+  <entry name="sophia_head.rig_pc">sophia_head.rig_pc</entry>
+  <entry name="sophia_head.matlib_pc">sophia_head.matlib_pc</entry>
+  <entry name="sophia_head_lod.ccmesh_pc">sophia_head_lod.ccmesh_pc</entry>
+  <entry name="sophia_head_lod.gcmesh_pc">sophia_head_lod.gcmesh_pc</entry>
+</streams>

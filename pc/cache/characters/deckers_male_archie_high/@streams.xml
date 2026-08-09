@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="archie_head_high.cpeg_pc">archie_head_high.cpeg_pc</entry>
+  <entry name="archie_head_high.gpeg_pc">archie_head_high.gpeg_pc</entry>
+  <entry name="archie_head_high.matlib_pc">archie_head_high.matlib_pc</entry>
+  <entry name="archie_body_high.cpeg_pc">archie_body_high.cpeg_pc</entry>
+  <entry name="archie_body_high.gpeg_pc">archie_body_high.gpeg_pc</entry>
+  <entry name="archie_body_high.matlib_pc">archie_body_high.matlib_pc</entry>
+</streams>

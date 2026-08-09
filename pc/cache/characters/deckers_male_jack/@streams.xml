@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="jack.ccmesh_pc">jack.ccmesh_pc</entry>
+  <entry name="jack.gcmesh_pc">jack.gcmesh_pc</entry>
+  <entry name="jack.cpeg_pc">jack.cpeg_pc</entry>
+  <entry name="jack.gpeg_pc">jack.gpeg_pc</entry>
+  <entry name="jack.rig_pc">jack.rig_pc</entry>
+  <entry name="jack_head.cpeg_pc">jack_head.cpeg_pc</entry>
+  <entry name="jack_head.gpeg_pc">jack_head.gpeg_pc</entry>
+  <entry name="jack_head.cmorph_pc">jack_head.cmorph_pc</entry>
+  <entry name="jack_head.rig_pc">jack_head.rig_pc</entry>
+  <entry name="jack_head.matlib_pc">jack_head.matlib_pc</entry>
+  <entry name="jack_head_lod.ccmesh_pc">jack_head_lod.ccmesh_pc</entry>
+  <entry name="jack_head_lod.gcmesh_pc">jack_head_lod.gcmesh_pc</entry>
+</streams>

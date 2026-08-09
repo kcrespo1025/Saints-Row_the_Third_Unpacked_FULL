@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="dakota.ccmesh_pc">dakota.ccmesh_pc</entry>
+  <entry name="dakota.gcmesh_pc">dakota.gcmesh_pc</entry>
+  <entry name="dakota.cpeg_pc">dakota.cpeg_pc</entry>
+  <entry name="dakota.gpeg_pc">dakota.gpeg_pc</entry>
+  <entry name="dakota.rig_pc">dakota.rig_pc</entry>
+  <entry name="dakota_head.cpeg_pc">dakota_head.cpeg_pc</entry>
+  <entry name="dakota_head.gpeg_pc">dakota_head.gpeg_pc</entry>
+  <entry name="dakota_head.cmorph_pc">dakota_head.cmorph_pc</entry>
+  <entry name="dakota_head.rig_pc">dakota_head.rig_pc</entry>
+  <entry name="dakota_head.matlib_pc">dakota_head.matlib_pc</entry>
+  <entry name="dakota_head_lod.ccmesh_pc">dakota_head_lod.ccmesh_pc</entry>
+  <entry name="dakota_head_lod.gcmesh_pc">dakota_head_lod.gcmesh_pc</entry>
+</streams>

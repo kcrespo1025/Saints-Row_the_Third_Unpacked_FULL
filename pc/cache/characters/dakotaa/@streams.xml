@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="dakotaa.ccmesh_pc">dakotaa.ccmesh_pc</entry>
+  <entry name="dakotaa.gcmesh_pc">dakotaa.gcmesh_pc</entry>
+  <entry name="dakotaa.cpeg_pc">dakotaa.cpeg_pc</entry>
+  <entry name="dakotaa.gpeg_pc">dakotaa.gpeg_pc</entry>
+  <entry name="dakotaa.rig_pc">dakotaa.rig_pc</entry>
+  <entry name="dakotaa_head.cpeg_pc">dakotaa_head.cpeg_pc</entry>
+  <entry name="dakotaa_head.gpeg_pc">dakotaa_head.gpeg_pc</entry>
+  <entry name="dakotaa_head.cmorph_pc">dakotaa_head.cmorph_pc</entry>
+  <entry name="dakotaa_head.rig_pc">dakotaa_head.rig_pc</entry>
+  <entry name="dakotaa_head.matlib_pc">dakotaa_head.matlib_pc</entry>
+  <entry name="dakotaa_head_lod.ccmesh_pc">dakotaa_head_lod.ccmesh_pc</entry>
+  <entry name="dakotaa_head_lod.gcmesh_pc">dakotaa_head_lod.gcmesh_pc</entry>
+</streams>

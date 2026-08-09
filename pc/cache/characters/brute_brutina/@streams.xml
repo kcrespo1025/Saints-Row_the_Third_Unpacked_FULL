@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="brutina.ccmesh_pc">brutina.ccmesh_pc</entry>
+  <entry name="brutina.gcmesh_pc">brutina.gcmesh_pc</entry>
+  <entry name="brutina.cpeg_pc">brutina.cpeg_pc</entry>
+  <entry name="brutina.gpeg_pc">brutina.gpeg_pc</entry>
+  <entry name="brutina.rig_pc">brutina.rig_pc</entry>
+  <entry name="brutina_head.cpeg_pc">brutina_head.cpeg_pc</entry>
+  <entry name="brutina_head.gpeg_pc">brutina_head.gpeg_pc</entry>
+  <entry name="brutina_head.cmorph_pc">brutina_head.cmorph_pc</entry>
+  <entry name="brutina_head.rig_pc">brutina_head.rig_pc</entry>
+  <entry name="brutina_head.matlib_pc">brutina_head.matlib_pc</entry>
+  <entry name="brutina_head_lod.ccmesh_pc">brutina_head_lod.ccmesh_pc</entry>
+  <entry name="brutina_head_lod.gcmesh_pc">brutina_head_lod.gcmesh_pc</entry>
+</streams>

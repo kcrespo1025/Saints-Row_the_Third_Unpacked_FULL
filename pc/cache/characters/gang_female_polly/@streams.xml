@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="polly.ccmesh_pc">polly.ccmesh_pc</entry>
+  <entry name="polly.gcmesh_pc">polly.gcmesh_pc</entry>
+  <entry name="polly.cpeg_pc">polly.cpeg_pc</entry>
+  <entry name="polly.gpeg_pc">polly.gpeg_pc</entry>
+  <entry name="polly.rig_pc">polly.rig_pc</entry>
+  <entry name="polly_head.cpeg_pc">polly_head.cpeg_pc</entry>
+  <entry name="polly_head.gpeg_pc">polly_head.gpeg_pc</entry>
+  <entry name="polly_head.cmorph_pc">polly_head.cmorph_pc</entry>
+  <entry name="polly_head.rig_pc">polly_head.rig_pc</entry>
+  <entry name="polly_head.matlib_pc">polly_head.matlib_pc</entry>
+  <entry name="polly_head_lod.ccmesh_pc">polly_head_lod.ccmesh_pc</entry>
+  <entry name="polly_head_lod.gcmesh_pc">polly_head_lod.gcmesh_pc</entry>
+</streams>

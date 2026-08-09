@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="roseanne.ccmesh_pc">roseanne.ccmesh_pc</entry>
+  <entry name="roseanne.gcmesh_pc">roseanne.gcmesh_pc</entry>
+  <entry name="roseanne.cpeg_pc">roseanne.cpeg_pc</entry>
+  <entry name="roseanne.gpeg_pc">roseanne.gpeg_pc</entry>
+  <entry name="roseanne.rig_pc">roseanne.rig_pc</entry>
+  <entry name="roseanne_head.cpeg_pc">roseanne_head.cpeg_pc</entry>
+  <entry name="roseanne_head.gpeg_pc">roseanne_head.gpeg_pc</entry>
+  <entry name="roseanne_head.cmorph_pc">roseanne_head.cmorph_pc</entry>
+  <entry name="roseanne_head.rig_pc">roseanne_head.rig_pc</entry>
+  <entry name="roseanne_head.matlib_pc">roseanne_head.matlib_pc</entry>
+  <entry name="roseanne_head_lod.ccmesh_pc">roseanne_head_lod.ccmesh_pc</entry>
+  <entry name="roseanne_head_lod.gcmesh_pc">roseanne_head_lod.gcmesh_pc</entry>
+</streams>

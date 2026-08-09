@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="raymond.ccmesh_pc">raymond.ccmesh_pc</entry>
+  <entry name="raymond.gcmesh_pc">raymond.gcmesh_pc</entry>
+  <entry name="raymond.cpeg_pc">raymond.cpeg_pc</entry>
+  <entry name="raymond.gpeg_pc">raymond.gpeg_pc</entry>
+  <entry name="raymond.rig_pc">raymond.rig_pc</entry>
+  <entry name="raymond_head.cpeg_pc">raymond_head.cpeg_pc</entry>
+  <entry name="raymond_head.gpeg_pc">raymond_head.gpeg_pc</entry>
+  <entry name="raymond_head.cmorph_pc">raymond_head.cmorph_pc</entry>
+  <entry name="raymond_head.rig_pc">raymond_head.rig_pc</entry>
+  <entry name="raymond_head.matlib_pc">raymond_head.matlib_pc</entry>
+  <entry name="raymond_head_lod.ccmesh_pc">raymond_head_lod.ccmesh_pc</entry>
+  <entry name="raymond_head_lod.gcmesh_pc">raymond_head_lod.gcmesh_pc</entry>
+</streams>

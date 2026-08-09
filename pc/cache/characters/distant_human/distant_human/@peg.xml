@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<peg version="13" platform="PC" little_endian="Little">
+  <textures>
+    <texture name="sr3_d-ped_dp.tga">
+      <frames>
+        <frame u04="0" width="256" height="256" format="DXT1" flags="Unknown9" levels="7" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">sr3_d-ped_dp.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="shd_greyopaque.tga">
+      <frames>
+        <frame u04="0" width="32" height="32" format="DXT1" flags="None" levels="4" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">shd_greyopaque.png</source>
+        </frame>
+      </frames>
+    </texture>
+  </textures>
+</peg>

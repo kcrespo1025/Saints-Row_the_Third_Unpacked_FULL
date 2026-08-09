@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="melissa.ccmesh_pc">melissa.ccmesh_pc</entry>
+  <entry name="melissa.gcmesh_pc">melissa.gcmesh_pc</entry>
+  <entry name="melissa.cpeg_pc">melissa.cpeg_pc</entry>
+  <entry name="melissa.gpeg_pc">melissa.gpeg_pc</entry>
+  <entry name="melissa.rig_pc">melissa.rig_pc</entry>
+  <entry name="melissa_head.cpeg_pc">melissa_head.cpeg_pc</entry>
+  <entry name="melissa_head.gpeg_pc">melissa_head.gpeg_pc</entry>
+  <entry name="melissa_head.cmorph_pc">melissa_head.cmorph_pc</entry>
+  <entry name="melissa_head.rig_pc">melissa_head.rig_pc</entry>
+  <entry name="melissa_head.matlib_pc">melissa_head.matlib_pc</entry>
+  <entry name="melissa_head_lod.ccmesh_pc">melissa_head_lod.ccmesh_pc</entry>
+  <entry name="melissa_head_lod.gcmesh_pc">melissa_head_lod.gcmesh_pc</entry>
+</streams>

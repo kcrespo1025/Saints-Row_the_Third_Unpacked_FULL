@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="archie.ccmesh_pc">archie.ccmesh_pc</entry>
+  <entry name="archie.gcmesh_pc">archie.gcmesh_pc</entry>
+  <entry name="archie.cpeg_pc">archie.cpeg_pc</entry>
+  <entry name="archie.gpeg_pc">archie.gpeg_pc</entry>
+  <entry name="archie.rig_pc">archie.rig_pc</entry>
+  <entry name="archie_head.cpeg_pc">archie_head.cpeg_pc</entry>
+  <entry name="archie_head.gpeg_pc">archie_head.gpeg_pc</entry>
+  <entry name="archie_head.cmorph_pc">archie_head.cmorph_pc</entry>
+  <entry name="archie_head.rig_pc">archie_head.rig_pc</entry>
+  <entry name="archie_head.matlib_pc">archie_head.matlib_pc</entry>
+  <entry name="archie_head_lod.ccmesh_pc">archie_head_lod.ccmesh_pc</entry>
+  <entry name="archie_head_lod.gcmesh_pc">archie_head_lod.gcmesh_pc</entry>
+</streams>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="mary.ccmesh_pc">mary.ccmesh_pc</entry>
+  <entry name="mary.gcmesh_pc">mary.gcmesh_pc</entry>
+  <entry name="mary.cpeg_pc">mary.cpeg_pc</entry>
+  <entry name="mary.gpeg_pc">mary.gpeg_pc</entry>
+  <entry name="mary.rig_pc">mary.rig_pc</entry>
+  <entry name="mary_head.cpeg_pc">mary_head.cpeg_pc</entry>
+  <entry name="mary_head.gpeg_pc">mary_head.gpeg_pc</entry>
+  <entry name="mary_head.cmorph_pc">mary_head.cmorph_pc</entry>
+  <entry name="mary_head.rig_pc">mary_head.rig_pc</entry>
+  <entry name="mary_head.matlib_pc">mary_head.matlib_pc</entry>
+  <entry name="mary_head_lod.ccmesh_pc">mary_head_lod.ccmesh_pc</entry>
+  <entry name="mary_head_lod.gcmesh_pc">mary_head_lod.gcmesh_pc</entry>
+</streams>

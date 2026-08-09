@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="grace.ccmesh_pc">grace.ccmesh_pc</entry>
+  <entry name="grace.gcmesh_pc">grace.gcmesh_pc</entry>
+  <entry name="grace.cpeg_pc">grace.cpeg_pc</entry>
+  <entry name="grace.gpeg_pc">grace.gpeg_pc</entry>
+  <entry name="grace.rig_pc">grace.rig_pc</entry>
+  <entry name="grace_head.cpeg_pc">grace_head.cpeg_pc</entry>
+  <entry name="grace_head.gpeg_pc">grace_head.gpeg_pc</entry>
+  <entry name="grace_head.cmorph_pc">grace_head.cmorph_pc</entry>
+  <entry name="grace_head.rig_pc">grace_head.rig_pc</entry>
+  <entry name="grace_head.matlib_pc">grace_head.matlib_pc</entry>
+  <entry name="grace_head_lod.ccmesh_pc">grace_head_lod.ccmesh_pc</entry>
+  <entry name="grace_head_lod.gcmesh_pc">grace_head_lod.gcmesh_pc</entry>
+</streams>

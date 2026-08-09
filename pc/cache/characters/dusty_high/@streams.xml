@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="dusty_head_high.cpeg_pc">dusty_head_high.cpeg_pc</entry>
+  <entry name="dusty_head_high.gpeg_pc">dusty_head_high.gpeg_pc</entry>
+  <entry name="dusty_head_high.matlib_pc">dusty_head_high.matlib_pc</entry>
+  <entry name="dusty_body_high.cpeg_pc">dusty_body_high.cpeg_pc</entry>
+  <entry name="dusty_body_high.gpeg_pc">dusty_body_high.gpeg_pc</entry>
+  <entry name="dusty_body_high.matlib_pc">dusty_body_high.matlib_pc</entry>
+</streams>

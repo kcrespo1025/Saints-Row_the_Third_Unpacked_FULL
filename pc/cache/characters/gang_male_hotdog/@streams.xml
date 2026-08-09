@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="hotdog.ccmesh_pc">hotdog.ccmesh_pc</entry>
+  <entry name="hotdog.gcmesh_pc">hotdog.gcmesh_pc</entry>
+  <entry name="hotdog.cpeg_pc">hotdog.cpeg_pc</entry>
+  <entry name="hotdog.gpeg_pc">hotdog.gpeg_pc</entry>
+  <entry name="hotdog.rig_pc">hotdog.rig_pc</entry>
+  <entry name="hotdog_head.cpeg_pc">hotdog_head.cpeg_pc</entry>
+  <entry name="hotdog_head.gpeg_pc">hotdog_head.gpeg_pc</entry>
+  <entry name="hotdog_head.cmorph_pc">hotdog_head.cmorph_pc</entry>
+  <entry name="hotdog_head.rig_pc">hotdog_head.rig_pc</entry>
+  <entry name="hotdog_head.matlib_pc">hotdog_head.matlib_pc</entry>
+  <entry name="hotdog_head_lod.ccmesh_pc">hotdog_head_lod.ccmesh_pc</entry>
+  <entry name="hotdog_head_lod.gcmesh_pc">hotdog_head_lod.gcmesh_pc</entry>
+</streams>

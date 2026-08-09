@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="myra.ccmesh_pc">myra.ccmesh_pc</entry>
+  <entry name="myra.gcmesh_pc">myra.gcmesh_pc</entry>
+  <entry name="myra.cpeg_pc">myra.cpeg_pc</entry>
+  <entry name="myra.gpeg_pc">myra.gpeg_pc</entry>
+  <entry name="myra.rig_pc">myra.rig_pc</entry>
+  <entry name="myra_head.cpeg_pc">myra_head.cpeg_pc</entry>
+  <entry name="myra_head.gpeg_pc">myra_head.gpeg_pc</entry>
+  <entry name="myra_head.cmorph_pc">myra_head.cmorph_pc</entry>
+  <entry name="myra_head.rig_pc">myra_head.rig_pc</entry>
+  <entry name="myra_head.matlib_pc">myra_head.matlib_pc</entry>
+  <entry name="myra_head_lod.ccmesh_pc">myra_head_lod.ccmesh_pc</entry>
+  <entry name="myra_head_lod.gcmesh_pc">myra_head_lod.gcmesh_pc</entry>
+</streams>

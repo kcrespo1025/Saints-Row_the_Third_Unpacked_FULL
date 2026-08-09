@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="ella.ccmesh_pc">ella.ccmesh_pc</entry>
+  <entry name="ella.gcmesh_pc">ella.gcmesh_pc</entry>
+  <entry name="ella.cpeg_pc">ella.cpeg_pc</entry>
+  <entry name="ella.gpeg_pc">ella.gpeg_pc</entry>
+  <entry name="ella.rig_pc">ella.rig_pc</entry>
+  <entry name="ella_head.cpeg_pc">ella_head.cpeg_pc</entry>
+  <entry name="ella_head.gpeg_pc">ella_head.gpeg_pc</entry>
+  <entry name="ella_head.cmorph_pc">ella_head.cmorph_pc</entry>
+  <entry name="ella_head.rig_pc">ella_head.rig_pc</entry>
+  <entry name="ella_head.matlib_pc">ella_head.matlib_pc</entry>
+  <entry name="ella_head_lod.ccmesh_pc">ella_head_lod.ccmesh_pc</entry>
+  <entry name="ella_head_lod.gcmesh_pc">ella_head_lod.gcmesh_pc</entry>
+</streams>

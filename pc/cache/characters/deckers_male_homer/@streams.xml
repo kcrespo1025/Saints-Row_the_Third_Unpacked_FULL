@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="homer.ccmesh_pc">homer.ccmesh_pc</entry>
+  <entry name="homer.gcmesh_pc">homer.gcmesh_pc</entry>
+  <entry name="homer.cpeg_pc">homer.cpeg_pc</entry>
+  <entry name="homer.gpeg_pc">homer.gpeg_pc</entry>
+  <entry name="homer.rig_pc">homer.rig_pc</entry>
+  <entry name="homer_head.cpeg_pc">homer_head.cpeg_pc</entry>
+  <entry name="homer_head.gpeg_pc">homer_head.gpeg_pc</entry>
+  <entry name="homer_head.cmorph_pc">homer_head.cmorph_pc</entry>
+  <entry name="homer_head.rig_pc">homer_head.rig_pc</entry>
+  <entry name="homer_head.matlib_pc">homer_head.matlib_pc</entry>
+  <entry name="homer_head_lod.ccmesh_pc">homer_head_lod.ccmesh_pc</entry>
+  <entry name="homer_head_lod.gcmesh_pc">homer_head_lod.gcmesh_pc</entry>
+</streams>

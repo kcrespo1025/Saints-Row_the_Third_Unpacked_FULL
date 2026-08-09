@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="layla.ccmesh_pc">layla.ccmesh_pc</entry>
+  <entry name="layla.gcmesh_pc">layla.gcmesh_pc</entry>
+  <entry name="layla.cpeg_pc">layla.cpeg_pc</entry>
+  <entry name="layla.gpeg_pc">layla.gpeg_pc</entry>
+  <entry name="layla.rig_pc">layla.rig_pc</entry>
+  <entry name="layla_head.cpeg_pc">layla_head.cpeg_pc</entry>
+  <entry name="layla_head.gpeg_pc">layla_head.gpeg_pc</entry>
+  <entry name="layla_head.cmorph_pc">layla_head.cmorph_pc</entry>
+  <entry name="layla_head.rig_pc">layla_head.rig_pc</entry>
+  <entry name="layla_head.matlib_pc">layla_head.matlib_pc</entry>
+  <entry name="layla_head_lod.ccmesh_pc">layla_head_lod.ccmesh_pc</entry>
+  <entry name="layla_head_lod.gcmesh_pc">layla_head_lod.gcmesh_pc</entry>
+</streams>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="beers.ccmesh_pc">beers.ccmesh_pc</entry>
+  <entry name="beers.gcmesh_pc">beers.gcmesh_pc</entry>
+  <entry name="beers.cpeg_pc">beers.cpeg_pc</entry>
+  <entry name="beers.gpeg_pc">beers.gpeg_pc</entry>
+  <entry name="beers.rig_pc">beers.rig_pc</entry>
+  <entry name="beer_head.cpeg_pc">beer_head.cpeg_pc</entry>
+  <entry name="beer_head.gpeg_pc">beer_head.gpeg_pc</entry>
+  <entry name="beer_head.cmorph_pc">beer_head.cmorph_pc</entry>
+  <entry name="beer_head.rig_pc">beer_head.rig_pc</entry>
+  <entry name="beer_head.matlib_pc">beer_head.matlib_pc</entry>
+  <entry name="beer_head_lod.ccmesh_pc">beer_head_lod.ccmesh_pc</entry>
+  <entry name="beer_head_lod.gcmesh_pc">beer_head_lod.gcmesh_pc</entry>
+</streams>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<peg version="13" platform="PC" little_endian="Little">
+  <textures>
+    <texture name="hotdog_lg_dp.tga">
+      <frames>
+        <frame u04="0" width="1024" height="1024" format="DXT1" flags="Unknown9" levels="9" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">hotdog_lg_dp.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="hotdog_lg_n.tga">
+      <frames>
+        <frame u04="0" width="1024" height="1024" format="DXT1" flags="Unknown9" levels="9" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">hotdog_lg_n.png</source>
+        </frame>
+      </frames>
+    </texture>
+  </textures>
+</peg>

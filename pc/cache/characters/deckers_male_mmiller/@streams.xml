@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="mmiller.ccmesh_pc">mmiller.ccmesh_pc</entry>
+  <entry name="mmiller.gcmesh_pc">mmiller.gcmesh_pc</entry>
+  <entry name="mmiller.cpeg_pc">mmiller.cpeg_pc</entry>
+  <entry name="mmiller.gpeg_pc">mmiller.gpeg_pc</entry>
+  <entry name="mmiller.rig_pc">mmiller.rig_pc</entry>
+  <entry name="mmiller_head.cpeg_pc">mmiller_head.cpeg_pc</entry>
+  <entry name="mmiller_head.gpeg_pc">mmiller_head.gpeg_pc</entry>
+  <entry name="mmiller_head.cmorph_pc">mmiller_head.cmorph_pc</entry>
+  <entry name="mmiller_head.rig_pc">mmiller_head.rig_pc</entry>
+  <entry name="mmiller_head.matlib_pc">mmiller_head.matlib_pc</entry>
+  <entry name="mmiller_head_lod.ccmesh_pc">mmiller_head_lod.ccmesh_pc</entry>
+  <entry name="mmiller_head_lod.gcmesh_pc">mmiller_head_lod.gcmesh_pc</entry>
+</streams>

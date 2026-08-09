@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="carrie.ccmesh_pc">carrie.ccmesh_pc</entry>
+  <entry name="carrie.gcmesh_pc">carrie.gcmesh_pc</entry>
+  <entry name="carrie.cpeg_pc">carrie.cpeg_pc</entry>
+  <entry name="carrie.gpeg_pc">carrie.gpeg_pc</entry>
+  <entry name="carrie.rig_pc">carrie.rig_pc</entry>
+  <entry name="carrie_head.cpeg_pc">carrie_head.cpeg_pc</entry>
+  <entry name="carrie_head.gpeg_pc">carrie_head.gpeg_pc</entry>
+  <entry name="carrie_head.cmorph_pc">carrie_head.cmorph_pc</entry>
+  <entry name="carrie_head.rig_pc">carrie_head.rig_pc</entry>
+  <entry name="carrie_head.matlib_pc">carrie_head.matlib_pc</entry>
+  <entry name="carrie_head_lod.ccmesh_pc">carrie_head_lod.ccmesh_pc</entry>
+  <entry name="carrie_head_lod.gcmesh_pc">carrie_head_lod.gcmesh_pc</entry>
+</streams>

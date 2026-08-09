@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="dog.ccmesh_pc">dog.ccmesh_pc</entry>
+  <entry name="dog.gcmesh_pc">dog.gcmesh_pc</entry>
+  <entry name="dog.cpeg_pc">dog.cpeg_pc</entry>
+  <entry name="dog.gpeg_pc">dog.gpeg_pc</entry>
+  <entry name="dog.rig_pc">dog.rig_pc</entry>
+</streams>

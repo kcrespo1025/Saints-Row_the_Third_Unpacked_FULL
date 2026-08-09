@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="candy.ccmesh_pc">candy.ccmesh_pc</entry>
+  <entry name="candy.gcmesh_pc">candy.gcmesh_pc</entry>
+  <entry name="candy.cpeg_pc">candy.cpeg_pc</entry>
+  <entry name="candy.gpeg_pc">candy.gpeg_pc</entry>
+  <entry name="candy.rig_pc">candy.rig_pc</entry>
+  <entry name="candy_head.cpeg_pc">candy_head.cpeg_pc</entry>
+  <entry name="candy_head.gpeg_pc">candy_head.gpeg_pc</entry>
+  <entry name="candy_head.cmorph_pc">candy_head.cmorph_pc</entry>
+  <entry name="candy_head.rig_pc">candy_head.rig_pc</entry>
+  <entry name="candy_head.matlib_pc">candy_head.matlib_pc</entry>
+  <entry name="candy_head_lod.ccmesh_pc">candy_head_lod.ccmesh_pc</entry>
+  <entry name="candy_head_lod.gcmesh_pc">candy_head_lod.gcmesh_pc</entry>
+</streams>

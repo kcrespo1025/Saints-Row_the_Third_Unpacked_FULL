@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="curt.ccmesh_pc">curt.ccmesh_pc</entry>
+  <entry name="curt.gcmesh_pc">curt.gcmesh_pc</entry>
+  <entry name="curt.cpeg_pc">curt.cpeg_pc</entry>
+  <entry name="curt.gpeg_pc">curt.gpeg_pc</entry>
+  <entry name="curt.rig_pc">curt.rig_pc</entry>
+  <entry name="earl_head.cpeg_pc">earl_head.cpeg_pc</entry>
+  <entry name="earl_head.gpeg_pc">earl_head.gpeg_pc</entry>
+  <entry name="earl_head.cmorph_pc">earl_head.cmorph_pc</entry>
+  <entry name="earl_head.rig_pc">earl_head.rig_pc</entry>
+  <entry name="earl_head.matlib_pc">earl_head.matlib_pc</entry>
+  <entry name="earl_head_lod.ccmesh_pc">earl_head_lod.ccmesh_pc</entry>
+  <entry name="earl_head_lod.gcmesh_pc">earl_head_lod.gcmesh_pc</entry>
+</streams>

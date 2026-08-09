@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="lisa2.ccmesh_pc">lisa2.ccmesh_pc</entry>
+  <entry name="lisa2.gcmesh_pc">lisa2.gcmesh_pc</entry>
+  <entry name="lisa2.cpeg_pc">lisa2.cpeg_pc</entry>
+  <entry name="lisa2.gpeg_pc">lisa2.gpeg_pc</entry>
+  <entry name="lisa2.rig_pc">lisa2.rig_pc</entry>
+  <entry name="jill_head.cpeg_pc">jill_head.cpeg_pc</entry>
+  <entry name="jill_head.gpeg_pc">jill_head.gpeg_pc</entry>
+  <entry name="jill_head.cmorph_pc">jill_head.cmorph_pc</entry>
+  <entry name="jill_head.rig_pc">jill_head.rig_pc</entry>
+  <entry name="jill_head.matlib_pc">jill_head.matlib_pc</entry>
+  <entry name="jill_head_lod.ccmesh_pc">jill_head_lod.ccmesh_pc</entry>
+  <entry name="jill_head_lod.gcmesh_pc">jill_head_lod.gcmesh_pc</entry>
+</streams>

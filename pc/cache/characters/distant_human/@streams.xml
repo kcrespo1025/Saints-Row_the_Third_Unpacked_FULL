@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="distant_human.ccmesh_pc">distant_human.ccmesh_pc</entry>
+  <entry name="distant_human.gcmesh_pc">distant_human.gcmesh_pc</entry>
+  <entry name="distant_human.cpeg_pc">distant_human.cpeg_pc</entry>
+  <entry name="distant_human.gpeg_pc">distant_human.gpeg_pc</entry>
+  <entry name="distant_human.rig_pc">distant_human.rig_pc</entry>
+</streams>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="dusty.ccmesh_pc">dusty.ccmesh_pc</entry>
+  <entry name="dusty.gcmesh_pc">dusty.gcmesh_pc</entry>
+  <entry name="dusty.cpeg_pc">dusty.cpeg_pc</entry>
+  <entry name="dusty.gpeg_pc">dusty.gpeg_pc</entry>
+  <entry name="dusty.rig_pc">dusty.rig_pc</entry>
+  <entry name="dusty_head.cpeg_pc">dusty_head.cpeg_pc</entry>
+  <entry name="dusty_head.gpeg_pc">dusty_head.gpeg_pc</entry>
+  <entry name="dusty_head.cmorph_pc">dusty_head.cmorph_pc</entry>
+  <entry name="dusty_head.rig_pc">dusty_head.rig_pc</entry>
+  <entry name="dusty_head.matlib_pc">dusty_head.matlib_pc</entry>
+  <entry name="npc_basehead_lod.ccmesh_pc">npc_basehead_lod.ccmesh_pc</entry>
+  <entry name="npc_basehead_lod.gcmesh_pc">npc_basehead_lod.gcmesh_pc</entry>
+</streams>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="ivan.ccmesh_pc">ivan.ccmesh_pc</entry>
+  <entry name="ivan.gcmesh_pc">ivan.gcmesh_pc</entry>
+  <entry name="ivan.cpeg_pc">ivan.cpeg_pc</entry>
+  <entry name="ivan.gpeg_pc">ivan.gpeg_pc</entry>
+  <entry name="ivan.rig_pc">ivan.rig_pc</entry>
+  <entry name="ivan_head.cpeg_pc">ivan_head.cpeg_pc</entry>
+  <entry name="ivan_head.gpeg_pc">ivan_head.gpeg_pc</entry>
+  <entry name="ivan_head.cmorph_pc">ivan_head.cmorph_pc</entry>
+  <entry name="ivan_head.rig_pc">ivan_head.rig_pc</entry>
+  <entry name="ivan_head.matlib_pc">ivan_head.matlib_pc</entry>
+  <entry name="ivan_head_lod.ccmesh_pc">ivan_head_lod.ccmesh_pc</entry>
+  <entry name="ivan_head_lod.gcmesh_pc">ivan_head_lod.gcmesh_pc</entry>
+</streams>

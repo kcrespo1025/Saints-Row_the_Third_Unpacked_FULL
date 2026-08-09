@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="chester.ccmesh_pc">chester.ccmesh_pc</entry>
+  <entry name="chester.gcmesh_pc">chester.gcmesh_pc</entry>
+  <entry name="chester.cpeg_pc">chester.cpeg_pc</entry>
+  <entry name="chester.gpeg_pc">chester.gpeg_pc</entry>
+  <entry name="chester.rig_pc">chester.rig_pc</entry>
+  <entry name="chester_head.cpeg_pc">chester_head.cpeg_pc</entry>
+  <entry name="chester_head.gpeg_pc">chester_head.gpeg_pc</entry>
+  <entry name="chester_head.cmorph_pc">chester_head.cmorph_pc</entry>
+  <entry name="chester_head.rig_pc">chester_head.rig_pc</entry>
+  <entry name="chester_head.matlib_pc">chester_head.matlib_pc</entry>
+  <entry name="chester_head_lod.ccmesh_pc">chester_head_lod.ccmesh_pc</entry>
+  <entry name="chester_head_lod.gcmesh_pc">chester_head_lod.gcmesh_pc</entry>
+</streams>

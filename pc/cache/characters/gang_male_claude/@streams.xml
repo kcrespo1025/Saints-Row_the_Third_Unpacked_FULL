@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="claude.ccmesh_pc">claude.ccmesh_pc</entry>
+  <entry name="claude.gcmesh_pc">claude.gcmesh_pc</entry>
+  <entry name="claude.cpeg_pc">claude.cpeg_pc</entry>
+  <entry name="claude.gpeg_pc">claude.gpeg_pc</entry>
+  <entry name="claude.rig_pc">claude.rig_pc</entry>
+  <entry name="claude_head.cpeg_pc">claude_head.cpeg_pc</entry>
+  <entry name="claude_head.gpeg_pc">claude_head.gpeg_pc</entry>
+  <entry name="claude_head.cmorph_pc">claude_head.cmorph_pc</entry>
+  <entry name="claude_head.rig_pc">claude_head.rig_pc</entry>
+  <entry name="claude_head.matlib_pc">claude_head.matlib_pc</entry>
+  <entry name="claude_head_lod.ccmesh_pc">claude_head_lod.ccmesh_pc</entry>
+  <entry name="claude_head_lod.gcmesh_pc">claude_head_lod.gcmesh_pc</entry>
+</streams>

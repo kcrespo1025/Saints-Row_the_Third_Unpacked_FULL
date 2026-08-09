@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<peg version="13" platform="PC" little_endian="Little">
+  <textures>
+    <texture name="brutina_sm_head_d.tga">
+      <frames>
+        <frame u04="0" width="512" height="512" format="DXT1" flags="None" levels="8" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">brutina_sm_head_d.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="brutina_sm_head_n.tga">
+      <frames>
+        <frame u04="0" width="256" height="256" format="DXT1" flags="Unknown9" levels="7" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">brutina_sm_head_n.png</source>
+        </frame>
+      </frames>
+    </texture>
+  </textures>
+</peg>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="anna.ccmesh_pc">anna.ccmesh_pc</entry>
+  <entry name="anna.gcmesh_pc">anna.gcmesh_pc</entry>
+  <entry name="anna.cpeg_pc">anna.cpeg_pc</entry>
+  <entry name="anna.gpeg_pc">anna.gpeg_pc</entry>
+  <entry name="anna.rig_pc">anna.rig_pc</entry>
+  <entry name="anna_head.cpeg_pc">anna_head.cpeg_pc</entry>
+  <entry name="anna_head.gpeg_pc">anna_head.gpeg_pc</entry>
+  <entry name="anna_head.cmorph_pc">anna_head.cmorph_pc</entry>
+  <entry name="anna_head.rig_pc">anna_head.rig_pc</entry>
+  <entry name="anna_head.matlib_pc">anna_head.matlib_pc</entry>
+  <entry name="anna_head_lod.ccmesh_pc">anna_head_lod.ccmesh_pc</entry>
+  <entry name="anna_head_lod.gcmesh_pc">anna_head_lod.gcmesh_pc</entry>
+</streams>

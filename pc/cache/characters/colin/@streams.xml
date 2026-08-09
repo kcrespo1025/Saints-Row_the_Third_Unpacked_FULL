@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="colin.ccmesh_pc">colin.ccmesh_pc</entry>
+  <entry name="colin.gcmesh_pc">colin.gcmesh_pc</entry>
+  <entry name="colin.cpeg_pc">colin.cpeg_pc</entry>
+  <entry name="colin.gpeg_pc">colin.gpeg_pc</entry>
+  <entry name="colin.rig_pc">colin.rig_pc</entry>
+</streams>

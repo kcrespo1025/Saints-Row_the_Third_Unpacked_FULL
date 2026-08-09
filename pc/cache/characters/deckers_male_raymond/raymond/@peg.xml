@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<peg version="13" platform="PC" little_endian="Little">
+  <textures>
+    <texture name="raymond_sm_upper_dp.tga">
+      <frames>
+        <frame u04="0" width="512" height="512" format="DXT1" flags="Unknown9" levels="8" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">raymond_sm_upper_dp.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="raymond_sm_upper_n.tga">
+      <frames>
+        <frame u04="0" width="256" height="512" format="DXT1" flags="Unknown9" levels="7" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">raymond_sm_upper_n.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="raymond_sm_lower_dp.tga">
+      <frames>
+        <frame u04="0" width="256" height="512" format="DXT1" flags="Unknown9" levels="7" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">raymond_sm_lower_dp.png</source>
+        </frame>
+      </frames>
+    </texture>
+    <texture name="raymond_sm_lower_n.tga">
+      <frames>
+        <frame u04="0" width="256" height="512" format="DXT1" flags="Unknown9" levels="7" animation_delay="1" u0E="0" u10="1" u12="1">
+          <source type="png">raymond_sm_lower_n.png</source>
+        </frame>
+      </frames>
+    </texture>
+  </textures>
+</peg>

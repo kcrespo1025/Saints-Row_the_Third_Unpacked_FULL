@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="roberta.ccmesh_pc">roberta.ccmesh_pc</entry>
+  <entry name="roberta.gcmesh_pc">roberta.gcmesh_pc</entry>
+  <entry name="roberta.cpeg_pc">roberta.cpeg_pc</entry>
+  <entry name="roberta.gpeg_pc">roberta.gpeg_pc</entry>
+  <entry name="roberta.rig_pc">roberta.rig_pc</entry>
+  <entry name="roberta_head.cpeg_pc">roberta_head.cpeg_pc</entry>
+  <entry name="roberta_head.gpeg_pc">roberta_head.gpeg_pc</entry>
+  <entry name="roberta_head.cmorph_pc">roberta_head.cmorph_pc</entry>
+  <entry name="roberta_head.rig_pc">roberta_head.rig_pc</entry>
+  <entry name="roberta_head.matlib_pc">roberta_head.matlib_pc</entry>
+  <entry name="roberta_head_lod.ccmesh_pc">roberta_head_lod.ccmesh_pc</entry>
+  <entry name="roberta_head_lod.gcmesh_pc">roberta_head_lod.gcmesh_pc</entry>
+</streams>

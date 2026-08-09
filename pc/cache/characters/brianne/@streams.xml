@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="brianne.ccmesh_pc">brianne.ccmesh_pc</entry>
+  <entry name="brianne.gcmesh_pc">brianne.gcmesh_pc</entry>
+  <entry name="brianne.cpeg_pc">brianne.cpeg_pc</entry>
+  <entry name="brianne.gpeg_pc">brianne.gpeg_pc</entry>
+  <entry name="brianne.rig_pc">brianne.rig_pc</entry>
+  <entry name="brianne_head.cpeg_pc">brianne_head.cpeg_pc</entry>
+  <entry name="brianne_head.gpeg_pc">brianne_head.gpeg_pc</entry>
+  <entry name="brianne_head.cmorph_pc">brianne_head.cmorph_pc</entry>
+  <entry name="brianne_head.rig_pc">brianne_head.rig_pc</entry>
+  <entry name="brianne_head.matlib_pc">brianne_head.matlib_pc</entry>
+  <entry name="npc_basehead_lod.ccmesh_pc">npc_basehead_lod.ccmesh_pc</entry>
+  <entry name="npc_basehead_lod.gcmesh_pc">npc_basehead_lod.gcmesh_pc</entry>
+</streams>

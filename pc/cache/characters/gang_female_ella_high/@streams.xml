@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="ella_head_high.cpeg_pc">ella_head_high.cpeg_pc</entry>
+  <entry name="ella_head_high.gpeg_pc">ella_head_high.gpeg_pc</entry>
+  <entry name="ella_head_high.matlib_pc">ella_head_high.matlib_pc</entry>
+  <entry name="ella_body_high.cpeg_pc">ella_body_high.cpeg_pc</entry>
+  <entry name="ella_body_high.gpeg_pc">ella_body_high.gpeg_pc</entry>
+  <entry name="ella_body_high.matlib_pc">ella_body_high.matlib_pc</entry>
+</streams>

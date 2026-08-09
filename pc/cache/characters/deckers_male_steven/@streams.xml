@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="steven.ccmesh_pc">steven.ccmesh_pc</entry>
+  <entry name="steven.gcmesh_pc">steven.gcmesh_pc</entry>
+  <entry name="steven.cpeg_pc">steven.cpeg_pc</entry>
+  <entry name="steven.gpeg_pc">steven.gpeg_pc</entry>
+  <entry name="steven.rig_pc">steven.rig_pc</entry>
+  <entry name="steven_head.cpeg_pc">steven_head.cpeg_pc</entry>
+  <entry name="steven_head.gpeg_pc">steven_head.gpeg_pc</entry>
+  <entry name="steven_head.cmorph_pc">steven_head.cmorph_pc</entry>
+  <entry name="steven_head.rig_pc">steven_head.rig_pc</entry>
+  <entry name="steven_head.matlib_pc">steven_head.matlib_pc</entry>
+  <entry name="steven_head_lod.ccmesh_pc">steven_head_lod.ccmesh_pc</entry>
+  <entry name="steven_head_lod.gcmesh_pc">steven_head_lod.gcmesh_pc</entry>
+</streams>

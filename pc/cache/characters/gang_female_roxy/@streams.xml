@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="roxy.ccmesh_pc">roxy.ccmesh_pc</entry>
+  <entry name="roxy.gcmesh_pc">roxy.gcmesh_pc</entry>
+  <entry name="roxy.cpeg_pc">roxy.cpeg_pc</entry>
+  <entry name="roxy.gpeg_pc">roxy.gpeg_pc</entry>
+  <entry name="roxy.rig_pc">roxy.rig_pc</entry>
+  <entry name="roxy_head.cpeg_pc">roxy_head.cpeg_pc</entry>
+  <entry name="roxy_head.gpeg_pc">roxy_head.gpeg_pc</entry>
+  <entry name="roxy_head.cmorph_pc">roxy_head.cmorph_pc</entry>
+  <entry name="roxy_head.rig_pc">roxy_head.rig_pc</entry>
+  <entry name="roxy_head.matlib_pc">roxy_head.matlib_pc</entry>
+  <entry name="roxy_head_lod.ccmesh_pc">roxy_head_lod.ccmesh_pc</entry>
+  <entry name="roxy_head_lod.gcmesh_pc">roxy_head_lod.gcmesh_pc</entry>
+</streams>

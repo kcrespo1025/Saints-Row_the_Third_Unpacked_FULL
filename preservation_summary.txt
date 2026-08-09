@@ -1,0 +1,73 @@
+﻿Saints Row: The Third preservation inventory
+Generated UTC: 2026-08-09T13:00:00.6075222Z
+
+No .nstr2_pc files found in original installation or extracted output.
+Mesh OBJ export not completed: no compatible open-source exporter found in available Gibbed release.
+
+.anim_pc`t25862`t267335828
+.png`t17748`t2591309071
+.xml`t17058`t13026801
+.cvbm_pc`t9636`t1122745
+.gvbm_pc`t9636`t1266108176
+.str2_pc`t4581`t1913607226
+.clmesh_pc`t4232`t11065572
+.glmesh_pc`t3991`t86593256
+.cmorph_pc`t2947`t259081676
+.cpeg_pc`t2891`t879977
+.gpeg_pc`t2839`t1494460944
+.gcmesh_pc`t2594`t230067264
+.ccmesh_pc`t2594`t5169262
+.xtbl`t1797`t75903910
+.rig_pc`t1604`t4007982
+.bnk_pc`t1335`t1323031954
+.cefct_pc`t991`t14401940
+.matlib_pc`t912`t1636784
+.ctdg_pc`t888`t77544
+.vint_doc`t882`t2624469
+.fxo_pc_dx11`t847`t24489464
+.fxo_pc`t844`t11157420
+.lua`t749`t11050645
+.cvtf_pc`t516`t6674466
+.mbnk_pc`t494`t1440424
+.raw`t398`t145186193
+.ccar_pc`t393`t30716824
+.gcar_pc`t393`t237176192
+.sim_pc`t376`t488460
+.gefct_pc`t370`t4475328
+.cte_xtbl`t334`t55437661
+.lm_pc`t303`t1935636
+.csc_pc`t192`t1757328
+.le_strings`t165`t9691540
+.csmesh_pc`t141`t160044
+.gsmesh_pc`t141`t2572380
+.vint_xdoc`t104`t3179931
+.czh_pc`t93`t177804
+.gzn_pc`t93`t3078184
+.czn_pc`t93`t5830552
+.asm_pc`t69`t3437926
+.dat`t15`t44117
+.lightmult_pc`t12`t5256
+.vf3_pc`t6`t157080
+.vad_pc`t5`t31264
+.grid_pc`t3`t1177
+.csrt_pc`t2`t6352
+.fxo`t2`t5172
+.gsrt_pc`t2`t79184
+.vint_proj`t2`t40623
+.gvcomp_pc`t1`t2418904
+.cvcomp_pc`t1`t51665
+.tga`t1`t921644
+
+OBJ export prototype:
+- Tool: D:\testSR3_to_www\tools\sr3_mesh_to_obj.py
+- Standard paired ccmesh/gcmesh pairs exported: 1,645
+- Unsupported packed/variant layouts: 949
+- OBJ output: D:\SR3_extracted\obj
+- Mesh manifest: D:\SR3_extracted\obj\mesh_export_manifest.csv
+- OBJ topology validation: 1,645 files checked, 0 invalid index bounds.
+- Updated metadata-driven export: 2,456 of 2,594 meshes exported.
+- Remaining unsupported variants: 138, mostly multi-element/custom accessory layouts.
+- OBJ topology validation: 2,456 files checked, 0 invalid index bounds.
+- Tail-layout fallback added for meshes whose vertex buffer has variable trailing metadata.
+- Updated export: 2,491 of 2,594 meshes exported.
+- Remaining unsupported variants: 103; no invalid OBJ index bounds detected.

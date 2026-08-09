@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="_a_rm_dt_02.xtbl">_a_rm_dt_02.xtbl</entry>
+  <entry name="_a_rm_dt_02_1st_convo.ctdg_pc">_a_rm_dt_02_1st_convo.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_2nd_convo.ctdg_pc">_a_rm_dt_02_2nd_convo.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_2nd_hunter_spawn.ctdg_pc">_a_rm_dt_02_2nd_hunter_spawn.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_3rd_convo.ctdg_pc">_a_rm_dt_02_3rd_convo.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_exit_lines.ctdg_pc">_a_rm_dt_02_exit_lines.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_hunter_spawn.ctdg_pc">_a_rm_dt_02_hunter_spawn.ctdg_pc</entry>
+  <entry name="_a_rm_dt_02_introduction.ctdg_pc">_a_rm_dt_02_introduction.ctdg_pc</entry>
+</streams>

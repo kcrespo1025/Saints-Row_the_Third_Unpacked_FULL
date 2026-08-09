@@ -1,0 +1,1196 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_RM_DT_02</Name>
+		<Start_Location>Disabled</Start_Location>
+		<Levels>
+			<Level>
+				<Cash_Award>2000</Cash_Award>
+				<Props_Award>400</Props_Award>
+				<Time_limit>180</Time_limit>
+				<End_exit></End_exit>
+				<Level_Exit>
+					<End_exit>exit door</End_exit>
+					<Required_cash>2000</Required_cash>
+					<End_pos>exit 01</End_pos>
+					<Required_cash_coop>4000</Required_cash_coop>
+					</Level_Exit>
+				<Level_flags>
+					<Flag>clear_starting_inventory</Flag>
+					<Flag>infinite_ammo</Flag>
+					<Flag>no_health_regen</Flag>
+					</Level_flags>
+				<Start_message>ACT_RUNNING_MAN_INTRO_L_2</Start_message>
+				<Banter>
+					<Category_Name>DT_02</Category_Name>
+					<Level_Start_Line>RM_DT02_Introduction_01</Level_Start_Line>
+					<Present_Spawn_Line>RM_DT02_Present_Spawn</Present_Spawn_Line>
+					<Present_Warning_Line>RM_DT02_Present_Explode_Warning</Present_Warning_Line>
+					<Hunter_Spawn_Lines>
+						<Hunter_Spawn_Line>
+							<Line_Name>RM_DT02_Hunter_Spawn_01</Line_Name>
+							</Hunter_Spawn_Line>
+						<Hunter_Spawn_Line>
+							<Line_Name>RM_DT02_Second_Hunter_Spawn_01</Line_Name>
+							</Hunter_Spawn_Line>
+						</Hunter_Spawn_Lines>
+					<Level_End_Lines>
+						<Level_End_Line>
+							<Line_Name>RM_DT02_Exit_Lines_01</Line_Name>
+							</Level_End_Line>
+						</Level_End_Lines>
+					</Banter>
+				<Timers>
+					<Timer>
+						<Name>Pop-up</Name>
+						<First_State_On>True</First_State_On>
+						<States>
+							<Duration>
+								<Duration>4000</Duration>
+								</Duration>
+							<Duration>
+								<Duration>1000</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					<Timer>
+						<Name>Traps</Name>
+						<First_State_On>False</First_State_On>
+						<States>
+							<Duration>
+								<Duration>2000</Duration>
+								</Duration>
+							<Duration>
+								<Duration>2000</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					<Timer>
+						<Name>Series 1</Name>
+						<First_State_On>False</First_State_On>
+						<States>
+							<Duration>
+								<Duration>2500</Duration>
+								</Duration>
+							<Duration>
+								<Duration>1500</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					<Timer>
+						<Name>Series 2</Name>
+						<First_State_On>False</First_State_On>
+						<States>
+							<Duration>
+								<Duration>2000</Duration>
+								</Duration>
+							<Duration>
+								<Duration>2000</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					<Timer>
+						<Name>Series 3</Name>
+						<First_State_On>False</First_State_On>
+						<States>
+							<Duration>
+								<Duration>1500</Duration>
+								</Duration>
+							<Duration>
+								<Duration>2500</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					<Timer>
+						<Name>Elec</Name>
+						<First_State_On>True</First_State_On>
+						<States>
+							<Duration>
+								<Duration>4000</Duration>
+								</Duration>
+							<Duration>
+								<Duration>2000</Duration>
+								</Duration>
+							</States>
+						</Timer>
+					</Timers>
+				<Safe_room>
+					<Safe_exit>start door</Safe_exit>
+					</Safe_room>
+				<Starting_inventory>
+					<Weapon>Pistol-Police</Weapon>
+					</Starting_inventory>
+				<Hunters>
+					<Hunter>npc_Brute_minigun</Hunter>
+					<Spawn_score>2000</Spawn_score>
+					<Init_spawn_num>1</Init_spawn_num>
+					<Spawn_nodes>
+						<Spawn_node>hunter spawn01</Spawn_node>
+						<Spawn_node>hunter spawn 02</Spawn_node>
+						<Spawn_node>hunter spawn 03</Spawn_node>
+						<Spawn_node>hunter spawn04</Spawn_node>
+						</Spawn_nodes>
+					<Health_Override>10000</Health_Override>
+					</Hunters>
+				<Traps>
+					<Trap>
+						<Trap_Name>Fire 01</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 01</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 005</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009</Script_Name>
+									<Script_Name>Vfx Runningman Fire 004</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;001&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Fire 02</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 02</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 005&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 004&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;001&gt;</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;004&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Fire 03</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 03</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 004&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 005&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;005&gt;</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;007&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Fire 04</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 04</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 004&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 005&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;004&gt;</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;003&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Fire 05</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 05</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 004&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 005&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;003&gt;</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;005&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Fire 06</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 06</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 004&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 005&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;002&gt;</Script_Name>
+									</Script_Names>
+								<Audio_Emitter>RM_DT_02_Firetrap&lt;006&gt;</Audio_Emitter>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Elec 02</Trap_Name>
+						<Trap_Type>
+							<Electric_Trap>
+								<Damage_Region>Elec_trigger02</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Electric 001&lt;001&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Electric 002&lt;001&gt;</Script_Name>
+									</Script_Names>
+								</Electric_Trap>
+							</Trap_Type>
+						<Timer>Elec</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Elec 04</Trap_Name>
+						<Trap_Type>
+							<Electric_Trap>
+								<Damage_Region>Elec trigger 04</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Electric 001&lt;003&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Electric 002&lt;003&gt;</Script_Name>
+									</Script_Names>
+								</Electric_Trap>
+							</Trap_Type>
+						<Timer>Elec</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Elec-S 03</Trap_Name>
+						<Trap_Type>
+							<Electric_Trap>
+								<Damage_Region>Elec trigger 03</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Electric 001&lt;002&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Electric 002&lt;002&gt;</Script_Name>
+									</Script_Names>
+								</Electric_Trap>
+							</Trap_Type>
+						<Timer>Series 1</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Elec-S 04</Trap_Name>
+						<Trap_Type>
+							<Electric_Trap>
+								<Damage_Region>Elec trigger 04S</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Electric 001&lt;005&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Electric 002&lt;005&gt;</Script_Name>
+									</Script_Names>
+								</Electric_Trap>
+							</Trap_Type>
+						<Timer>Series 2</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>Elec-S 05</Trap_Name>
+						<Trap_Type>
+							<Electric_Trap>
+								<Damage_Region>Elec trigger 05S</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Electric 001&lt;004&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Electric 002&lt;004&gt;</Script_Name>
+									</Script_Names>
+								</Electric_Trap>
+							</Trap_Type>
+						<Timer>Series 3</Timer>
+						</Trap>
+					<Trap>
+						<Trap_Name>New Fire a</Trap_Name>
+						<Trap_Type>
+							<Fire_Trap>
+								<Damage_Region>FT_trigger 05a</Damage_Region>
+								<Script_Names>
+									<Script_Name>Vfx Runningman Fire 004&lt;006&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 005&lt;006&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 006&lt;006&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 007&lt;006&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 008&lt;006&gt;</Script_Name>
+									<Script_Name>Vfx Runningman Fire 009&lt;006&gt;</Script_Name>
+									</Script_Names>
+								</Fire_Trap>
+							</Trap_Type>
+						<Timer>Traps</Timer>
+						</Trap>
+					</Traps>
+				<Targets>
+					<Target>
+						<Target_Name>Genki_unethical_mover_01&lt;001&gt;</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room01 trigger 02</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Genki_Money_Mover_01</Target_Name>
+						<Target_Type>Cash Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room01 trigger 02</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Genki_Hydro_Mover_01</Target_Name>
+						<Target_Type>Ethical Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room01 trigger 04</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Genki_unethical_mover_01</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Trigger_Name>Room01 trigger 01a</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Ethical_Target_Mover 001&lt;003&gt;</Target_Name>
+						<Target_Type>Ethical Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room01 trigger 03</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Money_Target_Mover 001&lt;004&gt;</Target_Name>
+						<Target_Type>Cash Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room01 trigger 03</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Genki_Money_Mover_01&lt;002&gt;</Target_Name>
+						<Target_Type>Cash Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room02_trigger 01</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Ethical_Target_Mover 001&lt;001&gt;</Target_Name>
+						<Target_Type>Ethical Target</Target_Type>
+						<Trigger_Name>Room02_trigger 02</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;006&gt;</Target_Name>
+						<Target_Type>Health Bonus Target</Target_Type>
+						<Trigger_Name>Room02_trigger 03</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Timer>Pop-up</Timer>
+						<Trigger_Name>Room02_trigger 02</Trigger_Name>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;002&gt;</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Trigger_Name>Room02_trigger 04</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Genki_health_mover_01</Target_Name>
+						<Target_Type>Health Bonus Target</Target_Type>
+						<Trigger_Name>Room02_trigger 05</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Genki_Money_Mover_01&lt;001&gt;</Target_Name>
+						<Target_Type>Cash Target</Target_Type>
+						<Trigger_Name>room 03 trigger</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;001&gt;</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Trigger_Name>Room03_trigger 02</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Genki_Hydro_Mover_01&lt;001&gt;</Target_Name>
+						<Target_Type>Ethical Target</Target_Type>
+						<Trigger_Name>Room 03 trigger</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Script_Mover&lt;001&gt;</Target_Name>
+						<Target_Type>Time Bonus Target</Target_Type>
+						<Trigger_Name>Room 03 trigger</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;004&gt;</Target_Name>
+						<Target_Type>Health Bonus Target</Target_Type>
+						<Trigger_Name>Room03_trigger 03</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;007&gt;</Target_Name>
+						<Target_Type>Health Bonus Target</Target_Type>
+						</Target>
+					<Target>
+						<Target_Name>Unethical_Target_Mover 001&lt;009&gt;</Target_Name>
+						<Target_Type>Unethical Target</Target_Type>
+						<Trigger_Name>room 04 trigger</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					<Target>
+						<Target_Name>Time_Target_Mover 001&lt;002&gt;</Target_Name>
+						<Target_Type>Time Bonus Target</Target_Type>
+						<Trigger_Name>Room02_trigger 04</Trigger_Name>
+						<Timer>Pop-up</Timer>
+						</Target>
+					</Targets>
+				<Init_spawn>RM_02_group</Init_spawn>
+				<Init_spawn_coop>RM_02_coop</Init_spawn_coop>
+				<Presents>
+					<Explosion>Exp Fireworks</Explosion>
+					<Explosion_Timer>30000</Explosion_Timer>
+					<Weapons>
+						<Weapon>Rifle-NG</Weapon>
+						<Weapon>Shotgun-Police</Weapon>
+						<Weapon>SMG-Storm</Weapon>
+						</Weapons>
+					<Navpoints>
+						<Navpoint>present 02</Navpoint>
+						<Navpoint>present 03</Navpoint>
+						<Navpoint>present 04</Navpoint>
+						<Navpoint>present 05</Navpoint>
+						<Navpoint>present 06</Navpoint>
+						<Navpoint>present 07</Navpoint>
+						<Navpoint>present 08</Navpoint>
+						<Navpoint>present 09</Navpoint>
+						<Navpoint>present 10</Navpoint>
+						</Navpoints>
+					<Alternative_Cash_Amount>100</Alternative_Cash_Amount>
+					</Presents>
+				<Automatic_Doors>
+					<Automatic_Door>
+						<Script_Trigger>door_Trigger_01</Script_Trigger>
+						<Door_Mover>start door</Door_Mover>
+						</Automatic_Door>
+					<Automatic_Door>
+						<Script_Trigger>door_Trigger_02</Script_Trigger>
+						<Door_Mover>exit door</Door_Mover>
+						</Automatic_Door>
+					<Automatic_Door>
+						<Script_Trigger>door_trigger_03</Script_Trigger>
+						<Door_Mover>mid door</Door_Mover>
+						</Automatic_Door>
+					</Automatic_Doors>
+				</Level>
+			</Levels>
+		<_Editor>
+			<Category>Activity</Category>
+			</_Editor>
+		<End_Warp_Sidewalk>False</End_Warp_Sidewalk>
+		<Warp_Location>start 01</Warp_Location>
+		<Second_Warp_Location>start 02</Second_Warp_Location>
+		<End_Warp_Location>end01</End_Warp_Location>
+		<Remote_End_Warp_Location>end02</Remote_End_Warp_Location>
+		<Explored_at_start>True</Explored_at_start>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Description>Describes the activity</Description>
+	<Required>false</Required>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Description>Where the activity will be started from</Description>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Explored_at_start</Name>
+		<Type>Selection</Type>
+		<Description>whether activity is explored when first enabled</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Cutscene</Name>
+		<Type>Reference</Type>
+		<Description>The cut scene to play before starting the activity</Description>
+		<Required>false</Required>
+		<Reference>
+			<File>cutscene.xtbl</File>
+			<Type>Cutscene.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Money</Display_Name>
+				<Description>Cash to be given for completing the level, in addition to any money earned during the activity</Description>
+				<Default>0</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Respect</Display_Name>
+				<Description>Props to be given for completing the level</Description>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Reward</Name>
+				<Type>Reference</Type>
+				<Description>Reward unlocked for completing the level</Description>
+				<Required>false</Required>
+				<Reference>
+					<File>unlockables.xtbl</File>
+					<Type>Unlockable.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Time_limit</Name>
+				<Type>Int</Type>
+				<Display_Name>Time Limit</Display_Name>
+				<Description>Amount of time (in seconds) the player has to complete this level before failing.</Description>
+				<Default>60</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Init_spawn</Name>
+				<Type>String</Type>
+				<Display_Name>Initial Spawn Group</Display_Name>
+				<Description>The script group to be spawned at the start of the activity.</Description>
+				<Required>false</Required>
+				</Element>
+			<Element>
+				<Name>Init_spawn_coop</Name>
+				<Type>String</Type>
+				<Display_Name>Initial Spawn Group (Co-op)</Display_Name>
+				<Description>The script group to be spawned at the start of the activity in co-op.</Description>
+				<Required>false</Required>
+				</Element>
+			<Element>
+				<Name>Start_message</Name>
+				<Type>Reference</Type>
+				<Display_Name>Start Message</Display_Name>
+				<Reference>
+					<File>localized_exports\Activity_text.xtbl</File>
+					<Type>Activity_Identifier.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Level_Exit</Name>
+				<Type>Element</Type>
+				<Display_Name>Level Exit</Display_Name>
+				<Element>
+					<Name>End_exit</Name>
+					<Type>String</Type>
+					<Display_Name>Level Exit Door</Display_Name>
+					<Description>The door leading to the exit for this level.  This door will be locked until the completion condition for this level is met.</Description>
+					</Element>
+				<Element>
+					<Name>End_exit2</Name>
+					<Type>String</Type>
+					<Display_Name>Level Exit Door 2</Display_Name>
+					<Description>The secondary door leading to the exit for this level.  This door will be locked until the completion</Description>
+					<Required>false</Required>
+					</Element>
+				<Element>
+					<Name>End_pos</Name>
+					<Type>String</Type>
+					<Display_Name>Level Exit Position</Display_Name>
+					<Description>The location of the exit (where the in-world GPS should pathfind to).</Description>
+					</Element>
+				<Element>
+					<Name>Required_cash</Name>
+					<Type>Int</Type>
+					<Display_Name>Required Cash</Display_Name>
+					<Description>The amount of money required before the level can be beaten an the exit door unlocks.</Description>
+					<Required>false</Required>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Required_cash_coop</Name>
+					<Type>Int</Type>
+					<Display_Name>Required Cash in Co-op</Display_Name>
+					<Description>The amount of money required before the level can be beaten an the exit door unlocks in co-op.</Description>
+					<Required>false</Required>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Banter</Name>
+				<Type>Element</Type>
+				<Element>
+					<Name>Category_Name</Name>
+					<Type>String</Type>
+					<Display_Name>Category Name</Display_Name>
+					<MaxLength>32</MaxLength>
+					</Element>
+				<Element>
+					<Name>Level_Start_Line</Name>
+					<Type>Reference</Type>
+					<Display_Name>Level Start Line</Display_Name>
+					<Required>false</Required>
+					<Reference>
+						<File>audio_line_tags.xtbl</File>
+						<Type>Audio_line.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Element>
+					<Name>Present_Spawn_Line</Name>
+					<Type>Reference</Type>
+					<Display_Name>Present Spawn Line</Display_Name>
+					<Required>false</Required>
+					<Reference>
+						<File>audio_line_tags.xtbl</File>
+						<Type>Audio_line.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Element>
+					<Name>Present_Warning_Line</Name>
+					<Type>Reference</Type>
+					<Display_Name>Present Warning Line</Display_Name>
+					<Required>false</Required>
+					<Reference>
+						<File>audio_line_tags.xtbl</File>
+						<Type>Audio_line.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Element>
+					<Name>Hunter_Spawn_Lines</Name>
+					<Type>Grid</Type>
+					<Display_Name>Hunter Spawn Lines</Display_Name>
+					<Required>false</Required>
+					<Element>
+						<Name>Hunter_Spawn_Line</Name>
+						<Type>Element</Type>
+						<Display_Name>Hunter Spawn Line</Display_Name>
+						<Element>
+							<Name>Line_Name</Name>
+							<Type>Reference</Type>
+							<Display_Name>Line Name</Display_Name>
+							<Reference>
+								<File>audio_line_tags.xtbl</File>
+								<Type>Audio_line.Name</Type>
+								<OpenSeparate>False</OpenSeparate>
+								</Reference>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				<Element>
+					<Name>Level_End_Lines</Name>
+					<Type>Grid</Type>
+					<Display_Name>Level End Lines</Display_Name>
+					<Required>false</Required>
+					<Element>
+						<Name>Level_End_Line</Name>
+						<Type>Element</Type>
+						<Display_Name>Level End Line</Display_Name>
+						<Element>
+							<Name>Line_Name</Name>
+							<Type>Reference</Type>
+							<Display_Name>Line Name</Display_Name>
+							<Reference>
+								<File>audio_line_tags.xtbl</File>
+								<Type>Audio_line.Name</Type>
+								<OpenSeparate>False</OpenSeparate>
+								</Reference>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Level_flags</Name>
+				<Type>Flags</Type>
+				<Display_Name>Level Flags</Display_Name>
+				<Description>Flags for this running man level.
+
+clear_starting_inventory: Removes all weapons outside weapons from the player's inventory when the level starts.
+
+no_weapons: The player is not allowed to use/pickup weapons.
+
+infinite_ammo: All player weapons get infinite ammo.</Description>
+				<Flag>clear_starting_inventory</Flag>
+				<Flag>no_weapons</Flag>
+				<Flag>infinite_ammo</Flag>
+				<Flag>no_health_regen</Flag>
+				</Element>
+			<Element>
+				<Name>Rewards</Name>
+				<Type>Grid</Type>
+				<Display_Name>Reward Thresholds</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Medal</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Medal</Name>
+						<Type>Selection</Type>
+						<Default>Bronze</Default>
+						<Choice>Bronze</Choice>
+						<Choice>Silver</Choice>
+						<Choice>Gold</Choice>
+						<Choice>Max</Choice>
+						</Element>
+					<Element>
+						<Name>Cash_required</Name>
+						<Type>Int</Type>
+						<Display_Name>Cash Required</Display_Name>
+						<Description>Cash required to earn this medal</Description>
+						<Default>0</Default>
+						<MinValue>0</MinValue>
+						</Element>
+					<Element>
+						<Name>Respect_reward</Name>
+						<Type>Int</Type>
+						<Display_Name>Respect Reward</Display_Name>
+						<Description>Respect rewarded for this medal</Description>
+						<Default>0</Default>
+						<MinValue>0</MinValue>
+						</Element>
+					<Element>
+						<Name>Time_mult</Name>
+						<Type>Float</Type>
+						<Display_Name>Time Multiplier</Display_Name>
+						<Description>Time multiplier to applied to the next level</Description>
+						<Default>1.0</Default>
+						<MinValue>1</MinValue>
+						</Element>
+					</Element>
+				<Num_Display_Rows>4</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Starting_inventory</Name>
+				<Type>List</Type>
+				<Display_Name>Starting Inventory</Display_Name>
+				<Description>List of weapons to automatically give the players at the start of the level.</Description>
+				<Required>false</Required>
+				<Element>
+					<Name>Weapon</Name>
+					<Type>Reference</Type>
+					<Reference>
+						<File>weapons.xtbl</File>
+						<Type>Weapon.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Max_Children>7</Max_Children>
+				<Min_Children>1</Min_Children>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				<Element_Name>Weapon</Element_Name>
+				</Element>
+			<Element>
+				<Name>Safe_room</Name>
+				<Type>Element</Type>
+				<Display_Name>Safe Room</Display_Name>
+				<Description>Setup properties for the safe room the player starts in before the current level.</Description>
+				<Required>false</Required>
+				<Element>
+					<Name>Safe_exit</Name>
+					<Type>String</Type>
+					<Display_Name>Safe Room Exit Door</Display_Name>
+					<Description>The door leading out of the safe room, into the play area for this level.</Description>
+					</Element>
+				<Element>
+					<Name>Safe_entry</Name>
+					<Type>String</Type>
+					<Display_Name>Safe Room Entry Door</Display_Name>
+					<Description>The door leading into this safe room, that should be locked upon starting this level.</Description>
+					<Required>false</Required>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Hunters</Name>
+				<Type>Element</Type>
+				<Description>Parameters for hunter spawning.</Description>
+				<Required>false</Required>
+				<Element>
+					<Name>Hunter</Name>
+					<Type>Reference</Type>
+					<Description>Hunter character type</Description>
+					<Reference>
+						<File>character.xtbl</File>
+						<Type>Character.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Element>
+					<Name>Spawn_score</Name>
+					<Type>Int</Type>
+					<Display_Name>Spawn Score</Display_Name>
+					<Description>Player score at which the first hunter should spawn.</Description>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Init_spawn_num</Name>
+					<Type>Int</Type>
+					<Display_Name>Initial Spawn Number</Display_Name>
+					<Description>Number of hunters to initially spawn.</Description>
+					<Default>2</Default>
+					<MinValue>1</MinValue>
+					<MaxValue>10</MaxValue>
+					</Element>
+				<Element>
+					<Name>Health_Override</Name>
+					<Type>Int</Type>
+					<Display_Name>Health Override</Display_Name>
+					<Required>false</Required>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Spawn_nodes</Name>
+					<Type>List</Type>
+					<Description>List of navpoints that hunters can spawn at.</Description>
+					<Element>
+						<Name>Spawn_node</Name>
+						<Type>String</Type>
+						<Description>Navpoint that hunters can spawn at.</Description>
+						</Element>
+					<Max_Children>6</Max_Children>
+					<Min_Children>1</Min_Children>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					<Element_Name>Spawn_node</Element_Name>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Traps</Name>
+				<Type>Grid</Type>
+				<Description>Setup traps for this running man level.</Description>
+				<Required>false</Required>
+				<Element>
+					<Name>Trap</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Trap_Name</Name>
+						<Type>String</Type>
+						<Display_Name>Name</Display_Name>
+						<Description>This is purely for referencing the traps here in the table. Not used in game whatsoever.</Description>
+						<Required>false</Required>
+						</Element>
+					<Element>
+						<Name>Trap_Type</Name>
+						<Type>ComboElement</Type>
+						<Display_Name>Trap Type</Display_Name>
+						<Element>
+							<Name>Spike_Trap</Name>
+							<Type>Element</Type>
+							<Required>false</Required>
+							<Element>
+								<Name>Mover</Name>
+								<Type>String</Type>
+								<Display_Name>Script Mover Name</Display_Name>
+								<Description>Name of the script mover referencing this trap</Description>
+								</Element>
+							</Element>
+						<Element>
+							<Name>Electric_Trap</Name>
+							<Type>Element</Type>
+							<Required>false</Required>
+							<Element>
+								<Name>Damage_Region</Name>
+								<Type>String</Type>
+								<Display_Name>Damage Trigger</Display_Name>
+								</Element>
+							<Element>
+								<Name>Audio_Emitter</Name>
+								<Type>String</Type>
+								<Display_Name>Audio Emitter</Display_Name>
+								<Required>false</Required>
+								</Element>
+							<Element>
+								<Name>Script_Names</Name>
+								<Type>Grid</Type>
+								<Display_Name>Script Names</Display_Name>
+								<Element>
+									<Name>Script_Name</Name>
+									<Type>String</Type>
+									<Display_Name>Script Name</Display_Name>
+									<Description>Name of the VFX in script</Description>
+									</Element>
+								<Num_Display_Rows>8</Num_Display_Rows>
+								</Element>
+							</Element>
+						<Element>
+							<Name>Fire_Trap</Name>
+							<Type>Element</Type>
+							<Required>false</Required>
+							<Element>
+								<Name>Damage_Region</Name>
+								<Type>String</Type>
+								<Display_Name>Damage Trigger</Display_Name>
+								</Element>
+							<Element>
+								<Name>Audio_Emitter</Name>
+								<Type>String</Type>
+								<Display_Name>Audio Emitter</Display_Name>
+								<Required>false</Required>
+								</Element>
+							<Element>
+								<Name>Script_Names</Name>
+								<Type>Grid</Type>
+								<Display_Name>Script Names</Display_Name>
+								<Element>
+									<Name>Script_Name</Name>
+									<Type>String</Type>
+									<Display_Name>Script Name</Display_Name>
+									<Description>Name of the VFX in script</Description>
+									</Element>
+								<Num_Display_Rows>8</Num_Display_Rows>
+								</Element>
+							</Element>
+						</Element>
+					<Element>
+						<Name>Timer</Name>
+						<Type>Reference</Type>
+						<Reference>
+							<File>..\levels\sr3_city\activities\_A_RM_DT_02.xtbl</File>
+							<Type>Activity.Levels.Level.Timers.Timer.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					</Element>
+				<Min_Children>1</Min_Children>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Targets</Name>
+				<Type>Grid</Type>
+				<Display_Name>PopUp Targets</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Target</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Target_Name</Name>
+						<Type>String</Type>
+						<Display_Name>Target Name</Display_Name>
+						</Element>
+					<Element>
+						<Name>Target_Type</Name>
+						<Type>Selection</Type>
+						<Display_Name>Target Type</Display_Name>
+						<Default>Ethical Target</Default>
+						<Choice>Ethical Target</Choice>
+						<Choice>Cash Target</Choice>
+						<Choice>Time Bonus Target</Choice>
+						<Choice>Unethical Target</Choice>
+						<Choice>Health Bonus Target</Choice>
+						</Element>
+					<Element>
+						<Name>Trigger_Name</Name>
+						<Type>String</Type>
+						<Display_Name>Trigger Name</Display_Name>
+						<Description>Trigger Region that causes this to pop up. Leave blank and it'll be up from the start.</Description>
+						<Required>false</Required>
+						</Element>
+					<Element>
+						<Name>Timer</Name>
+						<Type>Reference</Type>
+						<Description>Timer to use, if using one.</Description>
+						<Required>false</Required>
+						<Reference>
+							<File>..\levels\sr3_city\activities\_A_RM_DT_02.xtbl</File>
+							<Type>Activity.Levels.Level.Timers.Timer.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Presents</Name>
+				<Type>Element</Type>
+				<Required>false</Required>
+				<Element>
+					<Name>Explosion</Name>
+					<Type>Reference</Type>
+					<Default>0</Default>
+					<Reference>
+						<File>explosions.xtbl</File>
+						<Type>Explosion.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Element>
+					<Name>Explosion_Timer</Name>
+					<Type>Int</Type>
+					<Display_Name>Explosion Time</Display_Name>
+					<Description>Time until it explodes</Description>
+					<Default>0</Default>
+					</Element>
+				<Element>
+					<Name>Alternative_Cash_Amount</Name>
+					<Type>Int</Type>
+					<Display_Name>Alternative Cash Amount</Display_Name>
+					<Default>100</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Weapons</Name>
+					<Type>Grid</Type>
+					<Element>
+						<Name>Weapon</Name>
+						<Type>Reference</Type>
+						<Reference>
+							<File>weapons.xtbl</File>
+							<Type>Weapon.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				<Element>
+					<Name>Navpoints</Name>
+					<Type>Grid</Type>
+					<Description>A Navpoint to spawn a present at when an event occurs.</Description>
+					<Element>
+						<Name>Navpoint</Name>
+						<Type>String</Type>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Timers</Name>
+				<Type>Grid</Type>
+				<Display_Name>Timer Templates</Display_Name>
+				<Element>
+					<Name>Timer</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Name</Name>
+						<Type>String</Type>
+						<Display_Name>Timer Name</Display_Name>
+						<MaxLength>16</MaxLength>
+						</Element>
+					<Element>
+						<Name>First_State_On</Name>
+						<Type>Selection</Type>
+						<Display_Name>First State On</Display_Name>
+						<Description>Check this if the first state is an on state.</Description>
+						<Default>False</Default>
+						<Choice>True</Choice>
+						<Choice>False</Choice>
+						</Element>
+					<Element>
+						<Name>States</Name>
+						<Type>List</Type>
+						<Element>
+							<Name>Duration</Name>
+							<Type>Element</Type>
+							<Element>
+								<Name>Duration</Name>
+								<Type>Int</Type>
+								<Default>0</Default>
+								</Element>
+							</Element>
+						<Num_Display_Rows>8</Num_Display_Rows>
+						<Element_Name>Duration.Duration</Element_Name>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Automatic_Doors</Name>
+				<Type>Grid</Type>
+				<Display_Name>Automatic Doors</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Automatic_Door</Name>
+					<Type>Element</Type>
+					<Display_Name>Automatic Door</Display_Name>
+					<Element>
+						<Name>Script_Trigger</Name>
+						<Type>String</Type>
+						<Display_Name>Script Trigger</Display_Name>
+						</Element>
+					<Element>
+						<Name>Door_Mover</Name>
+						<Type>String</Type>
+						<Display_Name>Door Mover</Display_Name>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			</Element>
+		<Max_Children>8</Max_Children>
+		<Min_Children>1</Min_Children>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Activity</Name>
+		</Category>
+	</EntryCategories>
+</root>

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="sr3_city~s__int_dt_m18_plane$.czh_pc">sr3_city~s__int_dt_m18_plane$.czh_pc</entry>
+  <entry name="sr3_city~s__int_dt_m18_plane$.czn_pc">sr3_city~s__int_dt_m18_plane$.czn_pc</entry>
+  <entry name="sr3_city~f__int_dt_m18_plane$.czh_pc">sr3_city~f__int_dt_m18_plane$.czh_pc</entry>
+  <entry name="sr3_city~f__int_dt_m18_plane$.czn_pc">sr3_city~f__int_dt_m18_plane$.czn_pc</entry>
+  <entry name="battlebox_hose_a.clmesh_pc">battlebox_hose_a.clmesh_pc</entry>
+  <entry name="battlebox_hose_a.glmesh_pc">battlebox_hose_a.glmesh_pc</entry>
+  <entry name="battlebox1_n.cvbm_pc">battlebox1_n.cvbm_pc</entry>
+  <entry name="battlebox1_n.gvbm_pc">battlebox1_n.gvbm_pc</entry>
+  <entry name="battlebox1_d.cvbm_pc">battlebox1_d.cvbm_pc</entry>
+  <entry name="battlebox1_d.gvbm_pc">battlebox1_d.gvbm_pc</entry>
+  <entry name="battlebox_hose_a~l1.clmesh_pc">battlebox_hose_a~l1.clmesh_pc</entry>
+  <entry name="battlebox_hose_a~l1.glmesh_pc">battlebox_hose_a~l1.glmesh_pc</entry>
+  <entry name="battlebox_hose_a~l2.clmesh_pc">battlebox_hose_a~l2.clmesh_pc</entry>
+  <entry name="battlebox_hose_a~l2.glmesh_pc">battlebox_hose_a~l2.glmesh_pc</entry>
+  <entry name="battlebox_a.clmesh_pc">battlebox_a.clmesh_pc</entry>
+  <entry name="battlebox_a.glmesh_pc">battlebox_a.glmesh_pc</entry>
+  <entry name="stag_barricade_metal_n.cvbm_pc">stag_barricade_metal_n.cvbm_pc</entry>
+  <entry name="stag_barricade_metal_n.gvbm_pc">stag_barricade_metal_n.gvbm_pc</entry>
+  <entry name="stag_barricade_metal_d.cvbm_pc">stag_barricade_metal_d.cvbm_pc</entry>
+  <entry name="stag_barricade_metal_d.gvbm_pc">stag_barricade_metal_d.gvbm_pc</entry>
+  <entry name="grimemap01.cvbm_pc">grimemap01.cvbm_pc</entry>
+  <entry name="grimemap01.gvbm_pc">grimemap01.gvbm_pc</entry>
+  <entry name="battlebox_radar_n.cvbm_pc">battlebox_radar_n.cvbm_pc</entry>
+  <entry name="battlebox_radar_n.gvbm_pc">battlebox_radar_n.gvbm_pc</entry>
+  <entry name="battlebox_radar_d.cvbm_pc">battlebox_radar_d.cvbm_pc</entry>
+  <entry name="battlebox_radar_d.gvbm_pc">battlebox_radar_d.gvbm_pc</entry>
+  <entry name="stag_logo_a.cvbm_pc">stag_logo_a.cvbm_pc</entry>
+  <entry name="stag_logo_a.gvbm_pc">stag_logo_a.gvbm_pc</entry>
+  <entry name="battlebox_a~l1.clmesh_pc">battlebox_a~l1.clmesh_pc</entry>
+  <entry name="battlebox_a~l1.glmesh_pc">battlebox_a~l1.glmesh_pc</entry>
+  <entry name="battlebox_a~l2.clmesh_pc">battlebox_a~l2.clmesh_pc</entry>
+  <entry name="battlebox_a~l2.glmesh_pc">battlebox_a~l2.glmesh_pc</entry>
+</streams>

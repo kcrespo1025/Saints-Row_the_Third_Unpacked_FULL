@@ -1,0 +1,517 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_MH_SW_02</Name>
+		<Start_Location>Disabled</Start_Location>
+		<End_Warp_Sidewalk>True</End_Warp_Sidewalk>
+		<Levels>
+			<Level>
+				<Cash_Award>4000</Cash_Award>
+				<Props_Award>400</Props_Award>
+				<Duration>300</Duration>
+				<Destruction_Goal>200000</Destruction_Goal>
+				<Destruction_Goal_Coop>400000</Destruction_Goal_Coop>
+				<Hoods>
+					<Hood>
+						<Hood_Name>HOOD_YEARWOOD</Hood_Name>
+						</Hood>
+					</Hoods>
+				<General_Audio>
+					<Audio_Pause>3.0</Audio_Pause>
+					<Reaction_Probability>0.3</Reaction_Probability>
+					</General_Audio>
+				<Notoriety_Settings>
+					<Notoriety>
+						<Notoriety_Type>Police</Notoriety_Type>
+						<Min_Notoriety>1</Min_Notoriety>
+						<Max_Notoriety>3</Max_Notoriety>
+						</Notoriety>
+					<Notoriety>
+						<Notoriety_Type>Luchadores</Notoriety_Type>
+						<Min_Notoriety>2</Min_Notoriety>
+						<Max_Notoriety>5</Max_Notoriety>
+						</Notoriety>
+					</Notoriety_Settings>
+				<Combo_Info>
+					<Human_Combo_Multiplier>0.01</Human_Combo_Multiplier>
+					<Vehicle_Combo_Multiplier>0.04</Vehicle_Combo_Multiplier>
+					<Mover_Combo_Multiplier>0.02</Mover_Combo_Multiplier>
+					<Completion_Mult>4.5</Completion_Mult>
+					<Combo_Damage_Audio>15000</Combo_Damage_Audio>
+					<Combo_Decay_Cutoffs>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>2000</Destruction_Value>
+							<Decay_Mult>2.0</Decay_Mult>
+							<Start_Text_Intensity>0.2</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>4000</Destruction_Value>
+							<Decay_Mult>3.0</Decay_Mult>
+							<Start_Text_Intensity>0.4</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>8000</Destruction_Value>
+							<Decay_Mult>4.0</Decay_Mult>
+							<Start_Text_Intensity>0.6</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>12000</Destruction_Value>
+							<Decay_Mult>5.0</Decay_Mult>
+							<Start_Text_Intensity>0.8</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>20000</Destruction_Value>
+							<Decay_Mult>6.0</Decay_Mult>
+							<Start_Text_Intensity>0.9</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						<Combo_Decay_Cutoff>
+							<Destruction_Value>30000</Destruction_Value>
+							<Decay_Mult>7.0</Decay_Mult>
+							<Start_Text_Intensity>1.0</Start_Text_Intensity>
+							</Combo_Decay_Cutoff>
+						</Combo_Decay_Cutoffs>
+					<Combo_Beep_Thresholds>
+						<Combo_Beep_Threshold>
+							<Start_Percent>0.5</Start_Percent>
+							<Beep_Interval>1500</Beep_Interval>
+							</Combo_Beep_Threshold>
+						<Combo_Beep_Threshold>
+							<Start_Percent>0.2</Start_Percent>
+							<Beep_Interval>1000</Beep_Interval>
+							</Combo_Beep_Threshold>
+						<Combo_Beep_Threshold>
+							<Start_Percent>0.0</Start_Percent>
+							<Beep_Interval>500</Beep_Interval>
+							</Combo_Beep_Threshold>
+						</Combo_Beep_Thresholds>
+					<Combo_Max_Multiplier>2.0</Combo_Max_Multiplier>
+					</Combo_Info>
+				<Weapons>
+					<Weapon>
+						<Weapon_Name>Rifle-Gang</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>grenade</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>Pistol-Gang</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>Shotgun-Gang</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>SMG-Gang</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>Explosive-RocketLauncher</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					</Weapons>
+				</Level>
+			</Levels>
+		<_Editor>
+			<Category>Entries</Category>
+			</_Editor>
+		<Warp_Location>local_start</Warp_Location>
+		<Second_Warp_Location>remote_start</Second_Warp_Location>
+		<Explored_at_start>True</Explored_at_start>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Description>Describes the activity</Description>
+	<Required>false</Required>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Description>Where the activity will be started from</Description>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Explored_at_start</Name>
+		<Type>Selection</Type>
+		<Description>whether activity is explored when first enabled</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Cutscene</Name>
+		<Type>Reference</Type>
+		<Description>The cut scene to play before starting the activity</Description>
+		<Required>false</Required>
+		<Reference>
+			<File>cutscene.xtbl</File>
+			<Type>Cutscene.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Money</Display_Name>
+				<Description>Cash to be given for completing the level</Description>
+				<Default>0</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Respect</Display_Name>
+				<Description>Props to be given for completing the level</Description>
+				<Default>0</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Reward</Name>
+				<Type>Reference</Type>
+				<Description>Reward unlocked for completing the level</Description>
+				<Required>false</Required>
+				<Reference>
+					<File>unlockables.xtbl</File>
+					<Type>Unlockable.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Duration</Name>
+				<Type>Float</Type>
+				<Display_Name>Duration (s)</Display_Name>
+				<Description>Duration of the level, in seconds.</Description>
+				<Default>300</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Destruction_Goal</Name>
+				<Type>Int</Type>
+				<Display_Name>SP Destruction Goal</Display_Name>
+				<Description>Amount of damage that must be done to pass the level in single player mode.</Description>
+				<Unique>true</Unique>
+				<Default>50000</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Destruction_Goal_Coop</Name>
+				<Type>Int</Type>
+				<Display_Name>Co-op Destruction Goal</Display_Name>
+				<Description>Amount of damage that must be done to pass the level in co-op mode.</Description>
+				<Default>100000</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Hoods</Name>
+				<Type>Grid</Type>
+				<Description>The hoods the player must be in for the player to receive credit for destruction.</Description>
+				<Element>
+					<Name>Hood</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Hood_Name</Name>
+						<Type>Reference</Type>
+						<Display_Name>Hood Name</Display_Name>
+						<Description>The name of the hood the player must be in to get destruction credit.</Description>
+						<Reference>
+							<File>localized_exports\Hoods.xtbl</File>
+							<Type>Hoods_Identifier.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					</Element>
+				<Max_Children>3</Max_Children>
+				<Min_Children>0</Min_Children>
+				<Num_Display_Rows>3</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>General_Audio</Name>
+				<Type>Element</Type>
+				<Display_Name>General Audio</Display_Name>
+				<Element>
+					<Name>Audio_Pause</Name>
+					<Type>Float</Type>
+					<Display_Name>Cooldown Between Audio Lines (s)</Display_Name>
+					<Description>The amount of time, in seconds, that must pass before another audio line can play.</Description>
+					<Default>0.0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Reaction_Probability</Name>
+					<Type>Float</Type>
+					<Default>.3</Default>
+					<MinValue>0</MinValue>
+					<MaxValue>1</MaxValue>
+					<UseSlider>True</UseSlider>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Notoriety_Settings</Name>
+				<Type>Grid</Type>
+				<Display_Name>Notoriety Settings</Display_Name>
+				<Element>
+					<Name>Notoriety</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Notoriety_Type</Name>
+						<Type>Selection</Type>
+						<Display_Name>Notoriety Type</Display_Name>
+						<Description>The type/team to set notoriety for.</Description>
+						<Unique>true</Unique>
+						<Choice>Luchadores</Choice>
+						<Choice>Deckers</Choice>
+						<Choice>Morningstar</Choice>
+						<Choice>Police</Choice>
+						</Element>
+					<Element>
+						<Name>Min_Notoriety</Name>
+						<Type>Int</Type>
+						<Display_Name>Min Notoriety</Display_Name>
+						<Description>The minimum level notoriety can be,</Description>
+						<Default>0</Default>
+						<MinValue>0</MinValue>
+						<MaxValue>5</MaxValue>
+						</Element>
+					<Element>
+						<Name>Max_Notoriety</Name>
+						<Type>Int</Type>
+						<Display_Name>Max Notoriety</Display_Name>
+						<Description>The maximum level notoriety can be,</Description>
+						<Default>0</Default>
+						<MinValue>0</MinValue>
+						<MaxValue>5</MaxValue>
+						</Element>
+					</Element>
+				<Max_Children>2</Max_Children>
+				<Min_Children>0</Min_Children>
+				<Num_Display_Rows>4</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Combo_Info</Name>
+				<Type>Element</Type>
+				<Display_Name>Combo Info</Display_Name>
+				<Element>
+					<Name>Human_Combo_Multiplier</Name>
+					<Type>Float</Type>
+					<Display_Name>Human Combo Multiplier</Display_Name>
+					<Description>The amount that is added to the multiplier when a human is killed.</Description>
+					<Default>0.01</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Vehicle_Combo_Multiplier</Name>
+					<Type>Float</Type>
+					<Display_Name>Vehicle Combo Multiplier</Display_Name>
+					<Description>The amount that is added to the multiplier when a vehicle is killed.</Description>
+					<Default>0.05</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Mover_Combo_Multiplier</Name>
+					<Type>Float</Type>
+					<Display_Name>Mover Combo Multiplier</Display_Name>
+					<Description>The amount that is added to the multiplier when a mover is killed.</Description>
+					<Default>0.02</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Combo_Max_Multiplier</Name>
+					<Type>Float</Type>
+					<Display_Name>Combo Max Multiplier</Display_Name>
+					<Description>The max value the combo multiplier can have.  Not setting this allows the multiplier to have no cap.</Description>
+					<Required>false</Required>
+					<Default>3.0</Default>
+					<MinValue>1</MinValue>
+					</Element>
+				<Element>
+					<Name>Completion_Mult</Name>
+					<Type>Float</Type>
+					<Display_Name>Completion Additional Decay Multiplier</Display_Name>
+					<Description>This number is added to the Decay Multiplier after the activity is completed, to make it more difficult to maintain a combo.  This should force the activity to end quicker.  It cannot be negative.  If this is set to 0.0, there is no difference in the decay multiplier before or after completion.</Description>
+					<Default>0.0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Combo_Damage_Audio</Name>
+					<Type>Int</Type>
+					<Display_Name>Damage Threshold To Play Audio</Display_Name>
+					<Description>This is the amount the player must exceed in a single combo to play an audio line, such as "Whoo!".</Description>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Combo_Decay_Cutoffs</Name>
+					<Type>Grid</Type>
+					<Display_Name>Combo Decay Cutoffs</Display_Name>
+					<Element>
+						<Name>Combo_Decay_Cutoff</Name>
+						<Type>Element</Type>
+						<Display_Name>Combo Decay Cutoff</Display_Name>
+						<Element>
+							<Name>Destruction_Value</Name>
+							<Type>Int</Type>
+							<Display_Name>Destruction Value</Display_Name>
+							<Description>The destruction value for the current combo after which this decay will take effect.</Description>
+							<Default>0</Default>
+							<MinValue>0</MinValue>
+							</Element>
+						<Element>
+							<Name>Decay_Mult</Name>
+							<Type>Float</Type>
+							<Display_Name>Decay Multiplier</Display_Name>
+							<Description>This is a multiplier for how fast the combo meter should decay.  The higher the multiplier, the faster the decay.  It defaults to 1.0.
+
+The math for how this is used: current_time + increment/decay_multiplier or max_time/decay_multiplier.
+
+The smaller one is used.  The max_time, increment_time, and initial_time are set in the tweak table.</Description>
+							<Default>1.0</Default>
+							<MinValue>1</MinValue>
+							</Element>
+						<Element>
+							<Name>Start_Text_Intensity</Name>
+							<Type>Float</Type>
+							<Display_Name>Start Text Intensity</Display_Name>
+							<Description>The color of the text for this combo level.  It is a gradient where 0.0 is yellow, 0.5 is orange, and 1.0 is red.</Description>
+							<Default>0.0</Default>
+							<MinValue>0</MinValue>
+							<MaxValue>1</MaxValue>
+							</Element>
+						</Element>
+					<Max_Children>8</Max_Children>
+					<Min_Children>0</Min_Children>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				<Element>
+					<Name>Combo_Beep_Thresholds</Name>
+					<Type>Grid</Type>
+					<Display_Name>Combo Beep Thresholds</Display_Name>
+					<Element>
+						<Name>Combo_Beep_Threshold</Name>
+						<Type>Element</Type>
+						<Display_Name>Combo Beep Threshold</Display_Name>
+						<Element>
+							<Name>Start_Percent</Name>
+							<Type>Float</Type>
+							<Display_Name>Start Percent</Display_Name>
+							<Description>The percent of the combo meter above which this threshold will be used.</Description>
+							<Default>0.0</Default>
+							<MinValue>0</MinValue>
+							<MaxValue>1</MaxValue>
+							</Element>
+						<Element>
+							<Name>Beep_Interval</Name>
+							<Type>Int</Type>
+							<Display_Name>Beep Interval (ms)</Display_Name>
+							<Description>The length of time, in milliseconds, between audio beeps.</Description>
+							<Default>500</Default>
+							<MinValue>1</MinValue>
+							</Element>
+						</Element>
+					<Max_Children>3</Max_Children>
+					<Min_Children>0</Min_Children>
+					<Num_Display_Rows>3</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Weapons</Name>
+				<Type>Grid</Type>
+				<Description>The weapons to give the player at the start of the activity.</Description>
+				<Element>
+					<Name>Weapon</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Weapon_Name</Name>
+						<Type>Reference</Type>
+						<Display_Name>Weapon Name</Display_Name>
+						<Description>The name of the weapon to give to the player.  Only one weapon per weapon slot is accepted.  (You cannot give the STAG Charged Laser and the Rocket Launcher for example)</Description>
+						<Reference>
+							<File>weapons.xtbl</File>
+							<Type>Weapon.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Unlimited_Ammo</Name>
+						<Type>Selection</Type>
+						<Display_Name>Unlimited Ammo</Display_Name>
+						<Description>Whether the weapon should have unlimited ammo or not when given to the player.</Description>
+						<Default>False</Default>
+						<Choice>True</Choice>
+						<Choice>False</Choice>
+						</Element>
+					</Element>
+				<Max_Children>12</Max_Children>
+				<Min_Children>0</Min_Children>
+				<Num_Display_Rows>12</Num_Display_Rows>
+				</Element>
+			</Element>
+		<Max_Children>8</Max_Children>
+		<Min_Children>1</Min_Children>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Entries</Name>
+		</Category>
+	</EntryCategories>
+</root>

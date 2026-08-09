@@ -1,0 +1,340 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_IF_SW_02</Name>
+		<Start_Location>Disabled</Start_Location>
+		<Levels>
+			<Level>
+				<Cash_Award>4000</Cash_Award>
+				<Props_Award>400</Props_Award>
+				<Goal>200000</Goal>
+				<Duration>300</Duration>
+				<Max_Spots>2</Max_Spots>
+				<Crazy_Chance>.725</Crazy_Chance>
+				<Coop_Goal>400000</Coop_Goal>
+				<Crazy_Hit_Chance>.3</Crazy_Hit_Chance>
+				<Ring_Money_Percent>.6</Ring_Money_Percent>
+				<Bonus_Distance>9999</Bonus_Distance>
+				<Start_Vehicle_Info>
+					<Vehicle_Location>_A_IF_SW_02_Start01</Vehicle_Location>
+					<Vehicle_Spawn>car_4dr_standard03</Vehicle_Spawn>
+					</Start_Vehicle_Info>
+				<Hoods>
+					<Hood>
+						<Active_Hood>HOOD_YEARWOOD</Active_Hood>
+						<Bonus_Spots>
+							<Spot>
+								<Bonus_Center>_A_IF_SW_02_Bonus01</Bonus_Center>
+								<Bonus_Radius>60</Bonus_Radius>
+								<Multiplier>1.6</Multiplier>
+								<Min_Speed_Override>15</Min_Speed_Override>
+								<Max_Speed_Override>30</Max_Speed_Override>
+								</Spot>
+							<Spot>
+								<Bonus_Center>_A_IF_SW_02_Bonus 002</Bonus_Center>
+								<Bonus_Radius>80</Bonus_Radius>
+								<Multiplier>1.35</Multiplier>
+								<Min_Speed_Override>15</Min_Speed_Override>
+								<Max_Speed_Override>30</Max_Speed_Override>
+								</Spot>
+							<Spot>
+								<Bonus_Center>_A_IF_SW_02_Bonus 003</Bonus_Center>
+								<Bonus_Radius>70</Bonus_Radius>
+								<Multiplier>1.35</Multiplier>
+								<Min_Speed_Override>15</Min_Speed_Override>
+								<Max_Speed_Override>30</Max_Speed_Override>
+								</Spot>
+							</Bonus_Spots>
+						</Hood>
+					</Hoods>
+				<Crazy_Min_Speed>20.0</Crazy_Min_Speed>
+				<Crazy_Max_Speed>35.0</Crazy_Max_Speed>
+				</Level>
+			</Levels>
+		<_Editor>
+			<Category>Activity</Category>
+			</_Editor>
+		<Vehicle_Location></Vehicle_Location>
+		<Vehicle_Spawn></Vehicle_Spawn>
+		<Hoods></Hoods>
+		<End_Warp_Sidewalk>True</End_Warp_Sidewalk>
+		<Warp_Location>local_start</Warp_Location>
+		<Second_Warp_Location>remote_start</Second_Warp_Location>
+		<Explored_at_start>True</Explored_at_start>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Description>Describes the activity</Description>
+	<Required>false</Required>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Description>Where the activity will be started from</Description>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Explored_at_start</Name>
+		<Type>Selection</Type>
+		<Description>whether activity is explored when first enabled</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Cutscene</Name>
+		<Type>Reference</Type>
+		<Description>The cut scene to play before starting the activity</Description>
+		<Required>false</Required>
+		<Reference>
+			<File>cutscene.xtbl</File>
+			<Type>Cutscene.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Money</Display_Name>
+				<Description>Cash to be given for completing the level</Description>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Respect</Display_Name>
+				<Description>Props to be given for completing the level</Description>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Ring_Money_Percent</Name>
+				<Type>Float</Type>
+				<Display_Name>$/Ring %</Display_Name>
+				<Description>money per ring percent. After (goal * THIS) money is accumulated, a bonus ring dissappears</Description>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Goal</Name>
+				<Type>String</Type>
+				</Element>
+			<Element>
+				<Name>Coop_Goal</Name>
+				<Type>Int</Type>
+				<Display_Name>Coop Goal</Display_Name>
+				<Description>amount needed for co-op players</Description>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Duration</Name>
+				<Type>String</Type>
+				</Element>
+			<Element>
+				<Name>Bonus_Distance</Name>
+				<Type>Float</Type>
+				<Display_Name>Distance</Display_Name>
+				<Description>max distance between bonus spots</Description>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Max_Spots</Name>
+				<Type>String</Type>
+				</Element>
+			<Element>
+				<Name>Crazy_Chance</Name>
+				<Type>String</Type>
+				</Element>
+			<Element>
+				<Name>Crazy_Hit_Chance</Name>
+				<Type>Float</Type>
+				<Display_Name>Crazy Hit Chance</Display_Name>
+				<Description>Chance, from 0 to 1, that crazy vehicles avoid the player. -1- denotes ALL cars will try to dodge the player.</Description>
+				<Default>.65</Default>
+				<MinValue>0</MinValue>
+				<MaxValue>1</MaxValue>
+				</Element>
+			<Element>
+				<Name>Crazy_Min_Speed</Name>
+				<Type>Float</Type>
+				<Display_Name>Crazy Min Speed</Display_Name>
+				<Default>20.0</Default>
+				</Element>
+			<Element>
+				<Name>Crazy_Max_Speed</Name>
+				<Type>Float</Type>
+				<Display_Name>Crazy Max Speed</Display_Name>
+				<Default>40.0</Default>
+				</Element>
+			<Element>
+				<Name>Reward</Name>
+				<Type>Reference</Type>
+				<Description>Item received after a specific Fraud activity instance</Description>
+				<Required>false</Required>
+				<Reference>
+					<File>unlockables.xtbl</File>
+					<Type>Unlockable.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Start_Vehicle_Info</Name>
+				<Type>Element</Type>
+				<Display_Name>Starting Vehicle Information</Display_Name>
+				<Element>
+					<Name>Vehicle_Location</Name>
+					<Type>String</Type>
+					<Display_Name>Vehicle Location</Display_Name>
+					</Element>
+				<Element>
+					<Name>Vehicle_Spawn</Name>
+					<Type>Reference</Type>
+					<Display_Name>Vehicle To Spawn</Display_Name>
+					<Reference>
+						<File>vehicles.xtbl</File>
+						<Type>Vehicle.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Hoods</Name>
+				<Type>Grid</Type>
+				<Element>
+					<Name>Hood</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Active_Hood</Name>
+						<Type>Reference</Type>
+						<Display_Name>Active Hood</Display_Name>
+						<Description>The hood the player must be in to get points/money while doing fraud.</Description>
+						<Reference>
+							<File>localized_exports\Hoods.xtbl</File>
+							<Type>Hoods_Identifier.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Bonus_Spots</Name>
+						<Type>Grid</Type>
+						<Display_Name>Bonus Spots</Display_Name>
+						<Element>
+							<Name>Spot</Name>
+							<Type>Element</Type>
+							<Element>
+								<Name>Bonus_Center</Name>
+								<Type>String</Type>
+								<Display_Name>Navpoint Name</Display_Name>
+								</Element>
+							<Element>
+								<Name>Bonus_Radius</Name>
+								<Type>Float</Type>
+								<Display_Name>Bonus Radius</Display_Name>
+								<Default>0.0</Default>
+								</Element>
+							<Element>
+								<Name>Multiplier</Name>
+								<Type>Float</Type>
+								<Display_Name>Bonus Multiplier</Display_Name>
+								<Default>0.0</Default>
+								</Element>
+							<Element>
+								<Name>Fraud_Vehicle_Group</Name>
+								<Type>Reference</Type>
+								<Display_Name>Vehicle spawn group</Display_Name>
+								<Required>false</Required>
+								<Reference>
+									<File>spawn_info_categories.xtbl</File>
+									<Type>Category.Name</Type>
+									<OpenSeparate>False</OpenSeparate>
+									</Reference>
+								</Element>
+							<Element>
+								<Name>Min_Speed_Override</Name>
+								<Type>Float</Type>
+								<Display_Name>Min Speed Override</Display_Name>
+								<Default>5.0</Default>
+								</Element>
+							<Element>
+								<Name>Max_Speed_Override</Name>
+								<Type>Float</Type>
+								<Display_Name>Max Speed Override</Display_Name>
+								<Default>25.0</Default>
+								</Element>
+							</Element>
+						<Max_Children>8</Max_Children>
+						<Min_Children>1</Min_Children>
+						<Num_Display_Rows>8</Num_Display_Rows>
+						</Element>
+					</Element>
+				<Max_Children>3</Max_Children>
+				<Min_Children>1</Min_Children>
+				<Num_Display_Rows>3</Num_Display_Rows>
+				</Element>
+			</Element>
+		<Max_Children>8</Max_Children>
+		<Min_Children>1</Min_Children>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Activity</Name>
+		</Category>
+	</EntryCategories>
+</root>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="_a_ga_dt_03.lua">_a_ga_dt_03.lua</entry>
+  <entry name="_a_ga_dt_03.xtbl">_a_ga_dt_03.xtbl</entry>
+  <entry name="_a_ga_dt_03_activity_start_bf.ctdg_pc">_a_ga_dt_03_activity_start_bf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_bm.ctdg_pc">_a_ga_dt_03_activity_start_bm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_hf.ctdg_pc">_a_ga_dt_03_activity_start_hf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_wf.ctdg_pc">_a_ga_dt_03_activity_start_wf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_wm.ctdg_pc">_a_ga_dt_03_activity_start_wm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_wma.ctdg_pc">_a_ga_dt_03_activity_start_wma.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_activity_start_z.ctdg_pc">_a_ga_dt_03_activity_start_z.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_bf.ctdg_pc">_a_ga_dt_03_cross_bridge_bf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_bm.ctdg_pc">_a_ga_dt_03_cross_bridge_bm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_hf.ctdg_pc">_a_ga_dt_03_cross_bridge_hf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_wf.ctdg_pc">_a_ga_dt_03_cross_bridge_wf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_wm.ctdg_pc">_a_ga_dt_03_cross_bridge_wm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_wma.ctdg_pc">_a_ga_dt_03_cross_bridge_wma.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_cross_bridge_z.ctdg_pc">_a_ga_dt_03_cross_bridge_z.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_bf.ctdg_pc">_a_ga_dt_03_shoot_guy_1_bf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_bm.ctdg_pc">_a_ga_dt_03_shoot_guy_1_bm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_hf.ctdg_pc">_a_ga_dt_03_shoot_guy_1_hf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_wf.ctdg_pc">_a_ga_dt_03_shoot_guy_1_wf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_wm.ctdg_pc">_a_ga_dt_03_shoot_guy_1_wm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_wma.ctdg_pc">_a_ga_dt_03_shoot_guy_1_wma.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_1_z.ctdg_pc">_a_ga_dt_03_shoot_guy_1_z.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_bf.ctdg_pc">_a_ga_dt_03_shoot_guy_3_bf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_bm.ctdg_pc">_a_ga_dt_03_shoot_guy_3_bm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_hf.ctdg_pc">_a_ga_dt_03_shoot_guy_3_hf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_wf.ctdg_pc">_a_ga_dt_03_shoot_guy_3_wf.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_wm.ctdg_pc">_a_ga_dt_03_shoot_guy_3_wm.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_wma.ctdg_pc">_a_ga_dt_03_shoot_guy_3_wma.ctdg_pc</entry>
+  <entry name="_a_ga_dt_03_shoot_guy_3_z.ctdg_pc">_a_ga_dt_03_shoot_guy_3_z.ctdg_pc</entry>
+</streams>

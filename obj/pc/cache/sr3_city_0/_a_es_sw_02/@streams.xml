@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="sr3_city~f_a_es_sw_02`.czh_pc">sr3_city~f_a_es_sw_02`.czh_pc</entry>
+  <entry name="sr3_city~f_a_es_sw_02`.czn_pc">sr3_city~f_a_es_sw_02`.czn_pc</entry>
+  <entry name="escort_tigr_calm.anim_pc">escort_tigr_calm.anim_pc</entry>
+  <entry name="escort_drvr_nerv.anim_pc">escort_drvr_nerv.anim_pc</entry>
+  <entry name="escort_psgr_fttiger_a.anim_pc">escort_psgr_fttiger_a.anim_pc</entry>
+  <entry name="escort_drvr_fttiger_a.anim_pc">escort_drvr_fttiger_a.anim_pc</entry>
+  <entry name="escort_drvr_fttiger_b.anim_pc">escort_drvr_fttiger_b.anim_pc</entry>
+  <entry name="escort_psgr_fttiger_b.anim_pc">escort_psgr_fttiger_b.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_to_calm_a.anim_pc">escrt_psgr_pnch_to_calm_a.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_to_calm_b.anim_pc">escrt_psgr_pnch_to_calm_b.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_to_maul_a.anim_pc">escrt_psgr_pnch_to_maul_a.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_to_maul_b.anim_pc">escrt_psgr_pnch_to_maul_b.anim_pc</entry>
+  <entry name="escort_tigr_swipe_a.anim_pc">escort_tigr_swipe_a.anim_pc</entry>
+  <entry name="escort_tigr_swipe_b.anim_pc">escort_tigr_swipe_b.anim_pc</entry>
+  <entry name="escort_tigr_stbl_lft.anim_pc">escort_tigr_stbl_lft.anim_pc</entry>
+  <entry name="escort_tigr_stbl_rgt.anim_pc">escort_tigr_stbl_rgt.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_a.anim_pc">escrt_psgr_pnch_a.anim_pc</entry>
+  <entry name="escrt_psgr_pnch_b.anim_pc">escrt_psgr_pnch_b.anim_pc</entry>
+  <entry name="escort_psgr_calmtgr_a.anim_pc">escort_psgr_calmtgr_a.anim_pc</entry>
+  <entry name="escort_psgr_pettgr_a.anim_pc">escort_psgr_pettgr_a.anim_pc</entry>
+  <entry name="escort_psgr_pettgr_b.anim_pc">escort_psgr_pettgr_b.anim_pc</entry>
+</streams>

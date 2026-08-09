@@ -1,0 +1,1081 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_GA_DT_03</Name>
+		<Start_Location>Disabled</Start_Location>
+		<End_Warp_Location>Local_End_Warp</End_Warp_Location>
+		<Remote_End_Warp_Location>Remote_End_Warp</Remote_End_Warp_Location>
+		<Start_function>_A_GA_DT_03_start</Start_function>
+		<Cleanup_function>_A_GA_DT_03_cleanup</Cleanup_function>
+		<Levels>
+			<Level>
+				<Cash_Award>2000</Cash_Award>
+				<Props_Award>200</Props_Award>
+				<Player_Start_Info>
+					<Helicopter>
+						<Heli_Group_Name>ga_dt3_heli_group</Heli_Group_Name>
+						<Heli_Start>Heli_Start</Heli_Start>
+						</Helicopter>
+					</Player_Start_Info>
+				<Setup_Info>
+					<Node_Complete_Goal>19</Node_Complete_Goal>
+					<Max_Indicators>20</Max_Indicators>
+					<Protectee_Group>ga_dt3_protectee_group</Protectee_Group>
+					<Protectee>npc_Pierce</Protectee>
+					<Protectee_Indicator_Type>Defend</Protectee_Indicator_Type>
+					<Protectee_Indicator_Flags>
+						<Flag>Sticky</Flag>
+						<Flag>Display Distance</Flag>
+						</Protectee_Indicator_Flags>
+					<Attacker_Indicator_Type>Kill Full</Attacker_Indicator_Type>
+					<Attacker_Indicator_Flags>
+						<Flag>Sticky</Flag>
+						<Flag>Display Distance</Flag>
+						</Attacker_Indicator_Flags>
+					<Max_Indicator_Dist>100</Max_Indicator_Dist>
+					</Setup_Info>
+				<Weapons>
+					<Weapon>
+						<Weapon_Name>Explosive-RocketLauncher</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Name>Special-SniperRifle</Weapon_Name>
+						<Unlimited_Ammo>True</Unlimited_Ammo>
+						</Weapon>
+					</Weapons>
+				<Path>
+					<Path_Node>
+						<Event_Desc>Execute Lua</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Lua_Script</Type>
+								<Value>_A_GA_DT_03_start_instance</Value>
+								</Condition>
+							</Conditions>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Wait for LUA to finish</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Lua_Script</Type>
+								<Value>_A_GA_DT_03_lua_complete</Value>
+								</Condition>
+							</Conditions>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Wait</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Time_Expired</Type>
+								<Value>10</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_attack3</Attack_Group>
+								<Attack_Path>attack3_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									<Flag>Exit Vehicle on Path End</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Attack Group 4</Event_Desc>
+						<Event_Info>
+							<Destination>
+								<Navpoint>Node 4</Navpoint>
+								<Protectee_Dest_Flags>
+									<Flag>Should Run</Flag>
+									<Flag>Should Fire</Flag>
+									</Protectee_Dest_Flags>
+								</Destination>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>NPC_At_Dest</Type>
+								<Value>npc_Pierce</Value>
+								</Condition>
+							<Condition>
+								<Comparison>And</Comparison>
+								<Type>Group_Killed_All</Type>
+								<Value>ga_dt3_attack3</Value>
+								</Condition>
+							</Conditions>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Wait</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Time_Expired</Type>
+								<Value>10</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_attack4</Attack_Group>
+								<Attack_Path>attack4_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									<Flag>Exit Vehicle on Path End</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Move to Node 5</Event_Desc>
+						<Event_Info>
+							<Destination>
+								<Navpoint>Node 5</Navpoint>
+								<Protectee_Dest_Flags>
+									<Flag>Should Run</Flag>
+									<Flag>Should Fire</Flag>
+									</Protectee_Dest_Flags>
+								</Destination>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>NPC_At_Dest</Type>
+								<Value>npc_Pierce</Value>
+								</Condition>
+							<Condition>
+								<Comparison>And</Comparison>
+								<Type>Group_Killed_All</Type>
+								<Value>ga_dt3_attack4</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_attack7</Attack_Group>
+								<Attack_Path>attack7_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									<Flag>Exit Vehicle on Path End</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Wait</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Group_Killed_All</Type>
+								<Value>ga_dt3_attack7</Value>
+								</Condition>
+							</Conditions>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Move to Node6</Event_Desc>
+						<Event_Info>
+							<Destination>
+								<Navpoint>Node 6</Navpoint>
+								<Protectee_Dest_Flags>
+									<Flag>Should Run</Flag>
+									<Flag>Should Fire</Flag>
+									</Protectee_Dest_Flags>
+								</Destination>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>NPC_At_Dest</Type>
+								<Value>npc_Pierce</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_foot5</Attack_Group>
+								<Attack_Path>foot5_attack_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Wait</Event_Desc>
+						<Event_Info>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Group_Killed_All</Type>
+								<Value>ga_dt3_foot5</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_attack6</Attack_Group>
+								<Attack_Path>attack6_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									<Flag>Exit Vehicle on Path End</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					<Path_Node>
+						<Event_Desc>Move to End</Event_Desc>
+						<Event_Info>
+							<Destination>
+								<Navpoint>End</Navpoint>
+								<Protectee_Dest_Flags>
+									<Flag>Should Run</Flag>
+									<Flag>Should Fire</Flag>
+									</Protectee_Dest_Flags>
+								</Destination>
+							</Event_Info>
+						<Conditions>
+							<Condition>
+								<Comparison>Or</Comparison>
+								<Type>Time_Expired</Type>
+								<Value>15</Value>
+								</Condition>
+							<Condition>
+								<Comparison>And</Comparison>
+								<Type>NPC_At_Dest</Type>
+								<Value>npc_Pierce</Value>
+								</Condition>
+							</Conditions>
+						<Attackers>
+							<Attacker>
+								<Attack_Group>ga_dt3_attack5</Attack_Group>
+								<Attack_Path>attack5_path</Attack_Path>
+								<Target>Protectee Group</Target>
+								<Attack_Group_Flags>
+									<Flag>Spawn Hidden</Flag>
+									<Flag>Enable Indicators</Flag>
+									<Flag>Exit Vehicle on Path End</Flag>
+									</Attack_Group_Flags>
+								<Attacker_Leash>10</Attacker_Leash>
+								</Attacker>
+							</Attackers>
+						</Path_Node>
+					</Path>
+				<Start_Conversation>_A_GA_DT_03_Activity_Start</Start_Conversation>
+				<Complete_Line>GA_DT03_Reach_Crib</Complete_Line>
+				<Damage_Reaction_Lines>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Car_01</Line_Name>
+						</Damage_Reaction_Line>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Car_02</Line_Name>
+						</Damage_Reaction_Line>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Car_03</Line_Name>
+						</Damage_Reaction_Line>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Guy_02</Line_Name>
+						</Damage_Reaction_Line>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Guy_01_01</Line_Name>
+						</Damage_Reaction_Line>
+					<Damage_Reaction_Line>
+						<Line_Name>GA_DT01_Shoot_Guy_03_01</Line_Name>
+						</Damage_Reaction_Line>
+					</Damage_Reaction_Lines>
+				</Level>
+			</Levels>
+		<_Editor>
+			<Category>Entries</Category>
+			</_Editor>
+		<End_Warp_Sidewalk>False</End_Warp_Sidewalk>
+		<Force_Load_Zones>
+			<Zone_Groups>
+				<Zone_Group>
+					<Group_Name>AcrossWater</Group_Name>
+					<Exterior_Zones>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1116</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1016</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1215</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1115</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1015</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1114</Exterior_Zone_Id>
+							</Exterior_Zone>
+						<Exterior_Zone>
+							<Exterior_Zone_Id>1014</Exterior_Zone_Id>
+							</Exterior_Zone>
+						</Exterior_Zones>
+					</Zone_Group>
+				</Zone_Groups>
+			</Force_Load_Zones>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Description>Describes the activity</Description>
+	<Required>false</Required>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		<Description>Name of activity (for reference).</Description>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Description>Where the activity will be started from: "activity_start_ &lt;name of the activity&gt;".</Description>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Player_Outfit</Name>
+		<Type>Reference</Type>
+		<Display_Name>Player Outfit</Display_Name>
+		<Required>false</Required>
+		<Reference>
+			<File>customization_outfits.xtbl</File>
+			<Type>Outfit.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Cutscene</Name>
+		<Type>Reference</Type>
+		<Description>The cut scene to play before starting the activity.</Description>
+		<Required>false</Required>
+		<Reference>
+			<File>cutscene.xtbl</File>
+			<Type>Cutscene.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Start_function</Name>
+		<Type>String</Type>
+		<Display_Name>Start Function</Display_Name>
+		<Description>Lua function to be called on level start.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Cleanup_function</Name>
+		<Type>String</Type>
+		<Display_Name>Cleanup Function</Display_Name>
+		<Description>Lua function to be called on level end.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Cash</Display_Name>
+				<Description>Cash to be given for completing the level.</Description>
+				<Default>0</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Respect</Display_Name>
+				<Description>Respect to be given for completing the level.</Description>
+				<Default>0</Default>
+				<MinValue>0</MinValue>
+				</Element>
+			<Element>
+				<Name>Reward</Name>
+				<Type>Reference</Type>
+				<Description>Reward to be given for completing this level.</Description>
+				<Required>false</Required>
+				<Reference>
+					<File>unlockables.xtbl</File>
+					<Type>Unlockable.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Setup_Info</Name>
+				<Type>Element</Type>
+				<Display_Name>Setup Info</Display_Name>
+				<Description>Holds information for the protectee group, and indicators used during the activity.</Description>
+				<Element>
+					<Name>Node_Complete_Goal</Name>
+					<Type>Int</Type>
+					<Display_Name>Node Count to Complete Activity</Display_Name>
+					<Description>This is the number that is used to get the percent complete of the activity.  Completing each event node counts as 1 towards this number/goal.
+
+If there are 8 event nodes, and you set this number to 8, after the first node is completed the percent complete is 1/8th, after the second it is 2/8th, and so on.
+
+The reason this can be set manually is because in lua large parts of the activity can be scripted, but would otherwise only count as 1 node.  This allows the number to be set higher than the maximum node count, and then be updated from lua.
+
+NOTE: This number must always be AT LEAST the number of event nodes.  If you are not using lua, this number should always be the number of event nodes.</Description>
+					<Default>1</Default>
+					<MinValue>1</MinValue>
+					</Element>
+				<Element>
+					<Name>Max_Indicators</Name>
+					<Type>Int</Type>
+					<Display_Name>Maximum Indicator Count</Display_Name>
+					<Description>This is the number of object indicators that can be used at the start of the activity.</Description>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					<MaxValue>27</MaxValue>
+					</Element>
+				<Element>
+					<Name>Max_Indicator_Dist</Name>
+					<Type>Float</Type>
+					<Display_Name>Maximum Indicator Distance (m)</Display_Name>
+					<Description>This is the maximum distance, in meters, any eligible npc/vehicle can be from the protectee and still get an indicator.</Description>
+					<Default>0.0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Protectee_Group</Name>
+					<Type>String</Type>
+					<Display_Name>Protectee Group</Display_Name>
+					<Description>The protectee script group.</Description>
+					<MaxLength>32</MaxLength>
+					</Element>
+				<Element>
+					<Name>Protectee</Name>
+					<Type>String</Type>
+					<Description>The protectee script NPC</Description>
+					<MaxLength>32</MaxLength>
+					</Element>
+				<Element>
+					<Name>Protectee_Indicator_Type</Name>
+					<Type>Selection</Type>
+					<Display_Name>Protectee Indicator Type</Display_Name>
+					<Description>The type of object indicator the protectee should be given.</Description>
+					<Default>Defend</Default>
+					<Choice>Kill</Choice>
+					<Choice>Defend</Choice>
+					<Choice>Use</Choice>
+					<Choice>Revive</Choice>
+					<Choice>Location</Choice>
+					<Choice>Coop</Choice>
+					<Choice>Kill Full</Choice>
+					<Choice>Finisher</Choice>
+					</Element>
+				<Element>
+					<Name>Protectee_Indicator_Flags</Name>
+					<Type>Flags</Type>
+					<Display_Name>Protectee Indicator Flags</Display_Name>
+					<Description>What flags should be set for the protectee object indicator.</Description>
+					<Flag>Sticky</Flag>
+					<Flag>Display Distance</Flag>
+					<Flag>Pulse</Flag>
+					<Flag>Fade</Flag>
+					<Flag>Partial Hide</Flag>
+					</Element>
+				<Element>
+					<Name>Attacker_Indicator_Type</Name>
+					<Type>Selection</Type>
+					<Display_Name>Attacker Indicator Type</Display_Name>
+					<Description>The type of object indicator attackers should be given.</Description>
+					<Default>Kill Full</Default>
+					<Choice>Kill</Choice>
+					<Choice>Defend</Choice>
+					<Choice>Use</Choice>
+					<Choice>Revive</Choice>
+					<Choice>Location</Choice>
+					<Choice>Coop</Choice>
+					<Choice>Kill Full</Choice>
+					<Choice>Finisher</Choice>
+					</Element>
+				<Element>
+					<Name>Attacker_Indicator_Flags</Name>
+					<Type>Flags</Type>
+					<Display_Name>Attacker Indicator Flags</Display_Name>
+					<Description>What flags should be set for the attackers object indicators.</Description>
+					<Flag>Sticky</Flag>
+					<Flag>Display Distance</Flag>
+					<Flag>Pulse</Flag>
+					<Flag>Fade</Flag>
+					<Flag>Partial Hide</Flag>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Player_Start_Info</Name>
+				<Type>ComboElement</Type>
+				<Display_Name>Player Start Info</Display_Name>
+				<Description>The mode the player should be in when the activity starts.  This is optional in case the Warp Location / Remote Warp Location are used.  Those are only supported for "Normal" mode.</Description>
+				<Required>false</Required>
+				<Element>
+					<Name>Normal</Name>
+					<Type>Element</Type>
+					<Description>The player will be standing upright in normal movement mode.</Description>
+					<Required>false</Required>
+					<Element>
+						<Name>Local_Player_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Local Player Start</Display_Name>
+						<Description>The position the local player will be in when the activity starts.</Description>
+						<MaxLength>32</MaxLength>
+						</Element>
+					<Element>
+						<Name>Remote_Player_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Remote Player Start</Display_Name>
+						<Description>The position the remote player will be in when the activity starts.</Description>
+						<MaxLength>32</MaxLength>
+						</Element>
+					</Element>
+				<Element>
+					<Name>Rappelling</Name>
+					<Type>Element</Type>
+					<Display_Name>Rappelling Mode</Display_Name>
+					<Description>The player will be facing down hanging off the side of the building.</Description>
+					<Required>false</Required>
+					<Element>
+						<Name>Local_Player_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Local Player Start</Display_Name>
+						<Description>The position the local player will be in when the activity starts.</Description>
+						<MaxLength>32</MaxLength>
+						</Element>
+					<Element>
+						<Name>Remote_Player_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Remote Player Start</Display_Name>
+						<Description>The position the remote player will be in when the activity starts.</Description>
+						<MaxLength>32</MaxLength>
+						</Element>
+					<Element>
+						<Name>Camera_Restriction</Name>
+						<Type>Element</Type>
+						<Display_Name>Camera Restriction</Display_Name>
+						<Description>Should the camera be restricted?  For all final Guardian Angel instances, this should be enabled to hide the waist down of the player and co-op player.</Description>
+						<Required>false</Required>
+						<Element>
+							<Name>Restriction_Navpoint_Name</Name>
+							<Type>String</Type>
+							<Display_Name>Restriction Navpoint Name</Display_Name>
+							<Description>This is the navpoint that the pitch and heading angles use to determine the restriction.</Description>
+							<MaxLength>32</MaxLength>
+							</Element>
+						<Element>
+							<Name>Min_Pitch</Name>
+							<Type>Float</Type>
+							<Display_Name>Minimum Pitch (degrees)</Display_Name>
+							<Description>This is the minimum pitch, in degrees, the camera can move to.</Description>
+							<Default>0.0</Default>
+							</Element>
+						<Element>
+							<Name>Max_Pitch</Name>
+							<Type>Float</Type>
+							<Display_Name>Maximum Pitch (degrees)</Display_Name>
+							<Description>This is the maximum pitch, in degrees, the camera can move to.</Description>
+							<Default>0.0</Default>
+							</Element>
+						<Element>
+							<Name>Min_Heading</Name>
+							<Type>Float</Type>
+							<Display_Name>Minimum Heading (degrees)</Display_Name>
+							<Description>This is the minimum heading, in degrees, the camera can move to.</Description>
+							<Default>0.0</Default>
+							</Element>
+						<Element>
+							<Name>Max_Heading</Name>
+							<Type>Float</Type>
+							<Display_Name>Maximum Heading (degrees)</Display_Name>
+							<Description>This is the maximum heading, in degrees, the camera can move to.</Description>
+							<Default>0.0</Default>
+							</Element>
+						</Element>
+					</Element>
+				<Element>
+					<Name>Helicopter</Name>
+					<Type>Element</Type>
+					<Display_Name>In A Helicopter</Display_Name>
+					<Description>The player will be in a helicopter.</Description>
+					<Required>false</Required>
+					<Element>
+						<Name>Heli_Group_Name</Name>
+						<Type>String</Type>
+						<Display_Name>Helicopter Script Group Name</Display_Name>
+						<Description>This is the name of the script_group that contains the helicopter.</Description>
+						<MaxLength>32</MaxLength>
+						</Element>
+					<Element>
+						<Name>Heli_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Helicopter Starting Navpoint</Display_Name>
+						<Description>This is where the helicopter should be when the activity starts.</Description>
+						<Required>false</Required>
+						<MaxLength>32</MaxLength>
+						</Element>
+					</Element>
+				</Element>
+			<Element>
+				<Name>Weapons</Name>
+				<Type>Grid</Type>
+				<Description>The weapons to give the player at the start of the activity.</Description>
+				<Element>
+					<Name>Weapon</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Weapon_Name</Name>
+						<Type>Reference</Type>
+						<Display_Name>Weapon Name</Display_Name>
+						<Description>The name of the weapon to give to the player.  Only one weapon per weapon slot is accepted.  (You cannot give the STAG Charged Laser and the Rocket Launcher for example)</Description>
+						<Reference>
+							<File>weapons.xtbl</File>
+							<Type>Weapon.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Unlimited_Ammo</Name>
+						<Type>Selection</Type>
+						<Display_Name>Unlimited Ammo</Display_Name>
+						<Description>Whether the weapon should have unlimited ammo or not when given to the player.</Description>
+						<Default>False</Default>
+						<Choice>True</Choice>
+						<Choice>False</Choice>
+						</Element>
+					</Element>
+				<Max_Children>12</Max_Children>
+				<Min_Children>1</Min_Children>
+				<Num_Display_Rows>12</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Path</Name>
+				<Type>Grid</Type>
+				<Description>Specifies the path (sequence of events) for a protectee group.</Description>
+				<Element>
+					<Name>Path_Node</Name>
+					<Type>Element</Type>
+					<Display_Name>Event Node</Display_Name>
+					<Description>Actions and triggers for a given event along the protectee's path.</Description>
+					<Element>
+						<Name>Event_Desc</Name>
+						<Type>String</Type>
+						<Display_Name>Description</Display_Name>
+						<Description>Optional description for this event node, for development.  This is not read game-side.</Description>
+						</Element>
+					<Element>
+						<Name>Event_Info</Name>
+						<Type>Element</Type>
+						<Display_Name>Event Info</Display_Name>
+						<Element>
+							<Name>Destination</Name>
+							<Type>Element</Type>
+							<Display_Name>Protectee Destination</Display_Name>
+							<Description>Information about where the protectee group should move to for this node.</Description>
+							<Required>false</Required>
+							<Element>
+								<Name>Navpoint</Name>
+								<Type>String</Type>
+								<Display_Name>Destination Navpoint</Display_Name>
+								<Description>Navpoint the protectee should begin moving towards, or "disabled" if the protectee should remain at the previous node.</Description>
+								<MaxLength>32</MaxLength>
+								</Element>
+							<Element>
+								<Name>Protectee_Dest_Flags</Name>
+								<Type>Flags</Type>
+								<Display_Name>Protectee Destination Flags</Display_Name>
+								<Description>Flags for how the protectee should move to the destination.</Description>
+								<Flag>Should Run</Flag>
+								<Flag>Should Fire</Flag>
+								</Element>
+							</Element>
+						<Element>
+							<Name>Max_Indicators</Name>
+							<Type>Int</Type>
+							<Display_Name>Reset Maximum Indicator Count</Display_Name>
+							<Description>If selected, this will reset the maximum number of possible indicators that can be used when the event node starts.</Description>
+							<Required>false</Required>
+							<Default>0</Default>
+							<MinValue>0</MinValue>
+							<MaxValue>27</MaxValue>
+							</Element>
+						<Element>
+							<Name>Player_Trigger</Name>
+							<Type>String</Type>
+							<Display_Name>Player Destination Trigger</Display_Name>
+							<Description>A navpoint that should be highlighted for the player to go to.</Description>
+							<Required>false</Required>
+							<MaxLength>32</MaxLength>
+							</Element>
+						<Element>
+							<Name>Hint</Name>
+							<Type>Reference</Type>
+							<Display_Name>HUD message</Display_Name>
+							<Description>Name of the string in activity_strings.xls to display in the HUD for the player, upon reaching this path node.</Description>
+							<Required>false</Required>
+							<Reference>
+								<File>localized_exports\Activity_text.xtbl</File>
+								<Type>Activity_Identifier.Name</Type>
+								<OpenSeparate>False</OpenSeparate>
+								</Reference>
+							</Element>
+						</Element>
+					<Element>
+						<Name>Conditions</Name>
+						<Type>List</Type>
+						<Display_Name>Complete Conditions</Display_Name>
+						<Description>List of conditions to be met in order to move onto the next path node.  If multiple conditions are listed, they are logically ORed together (given to conditions 1 &amp; 2, this node is complete once condition 1 OR condition 2 is meet).</Description>
+						<Element>
+							<Name>Condition</Name>
+							<Type>Element</Type>
+							<Description>A single condition that will be ORed with any other conditions.</Description>
+							<Element>
+								<Name>Comparison</Name>
+								<Type>Selection</Type>
+								<Display_Name>Comparison Type</Display_Name>
+								<Description>This is how this conditional should be compared with the results of previous conditionals.
+
+It uses a logical comparison.  So if AND is chosen, the result of the previous conditionals and the current conditional must BOTH be True for the conditional to evaluate as complete.  If OR, only one has to be True.</Description>
+								<Default>Or</Default>
+								<Choice>Or</Choice>
+								<Choice>And</Choice>
+								</Element>
+							<Element>
+								<Name>Type</Name>
+								<Type>Selection</Type>
+								<Description>Sets the type of this condition.
+
+All_Attack_Groups_At_Node_Killed:
+All attack groups spawned from the specified node have been killed.  If no node is specified, the current node is used.  The first node starts at 0 (not 1).  Only nodes up to and including the node this condition is inside are valid.
+
+All_Attack_Groups_Killed:
+All attack groups spawned from the first node up to and including this node have been killed.
+
+Group_At_Dest_All:
+All members of a group have reached their destination.
+
+Group_At_Dest_Any:
+Any member of a group reached their destination.
+
+Group_Killed_All:
+All members of a group are killed.
+
+Group_Killed_Any:
+Any member of a group a killed.
+
+Lua_Script:
+The specified Lua script function returns true.
+
+NPC_At_Dest:
+A particular NPC has reached their destination.
+
+NPC_Killed:
+A particular NPC has been killed.
+
+Player_At_Dest:
+The player has reached the specified navpoint.
+
+Time_Expired:
+Wait a certain amount of time, specified in seconds.
+
+Vehicle_Killed:
+A particular vehicle has been destroyed.</Description>
+								<Choice>Time_Expired</Choice>
+								<Choice>Group_Killed_Any</Choice>
+								<Choice>Group_Killed_All</Choice>
+								<Choice>Group_At_Dest_Any</Choice>
+								<Choice>Group_At_Dest_All</Choice>
+								<Choice>All_Attack_Groups_At_Node_Killed</Choice>
+								<Choice>Vehicle_Killed</Choice>
+								<Choice>NPC_Killed</Choice>
+								<Choice>NPC_At_Dest</Choice>
+								<Choice>Lua_Script</Choice>
+								<Choice>Player_At_Dest</Choice>
+								<Choice>All_Attack_Groups_Killed</Choice>
+								</Element>
+							<Element>
+								<Name>Value</Name>
+								<Type>String</Type>
+								<Description>Sets the value of the conditional.</Description>
+								<Required>false</Required>
+								<MaxLength>32</MaxLength>
+								</Element>
+							</Element>
+						<Max_Children>4</Max_Children>
+						<Min_Children>1</Min_Children>
+						<Num_Display_Rows>8</Num_Display_Rows>
+						<Element_Name>Condition.Type</Element_Name>
+						</Element>
+					<Element>
+						<Name>Attackers</Name>
+						<Type>Grid</Type>
+						<Display_Name>Attack Groups</Display_Name>
+						<Description>Attacker groups to spawn once the protectee reaches the specified navpoint for this node.</Description>
+						<Required>false</Required>
+						<Element>
+							<Name>Attacker</Name>
+							<Type>Element</Type>
+							<Display_Name>Attack Group</Display_Name>
+							<Element>
+								<Name>Attack_Group</Name>
+								<Type>String</Type>
+								<Display_Name>Group</Display_Name>
+								<Description>This attacker's script_group name.</Description>
+								<MaxLength>32</MaxLength>
+								</Element>
+							<Element>
+								<Name>Attack_Path</Name>
+								<Type>String</Type>
+								<Display_Name>Path</Display_Name>
+								<Description>The path the attackers should follow once they are spawned.</Description>
+								<Required>false</Required>
+								<MaxLength>32</MaxLength>
+								</Element>
+							<Element>
+								<Name>Target</Name>
+								<Type>Selection</Type>
+								<Description>Player(s) that should be attacked (in none co-op play, each selection has the same effect).</Description>
+								<Default>Protectee Group</Default>
+								<Choice>Protectee Group</Choice>
+								<Choice>Protectee</Choice>
+								<Choice>Both Players</Choice>
+								<Choice>Local Player</Choice>
+								<Choice>Remote Player</Choice>
+								<Choice>None</Choice>
+								</Element>
+							<Element>
+								<Name>Attacker_Leash</Name>
+								<Type>Float</Type>
+								<Display_Name>Max Distance From Navpoint</Display_Name>
+								<Description>The max distance the attacker can be from the destination navpoint after it has finished moving along the specified path.  No leash is set if the value is 0 or if no navpoint is set.  This is cleared and reset at the end of each complete condition so the npc can follow to the next navpoint.</Description>
+								<Required>false</Required>
+								<Default>0.0</Default>
+								<MinValue>0</MinValue>
+								</Element>
+							<Element>
+								<Name>Attack_Group_Flags</Name>
+								<Type>Flags</Type>
+								<Display_Name>Attack Group Flags</Display_Name>
+								<Description>These flags represent different options that can be selected for this attack group.
+
+Drop Off:
+If selected a helicopter drop-off will occur.  This currently only works if the vehicle is a helicopter, and a path is supplied.
+
+Spawn Hidden:
+If selected, the group of attackers will be hidden until this node is reached.  If not selected, they will be visible from the start of the activity.
+
+Enable Indicators:
+If selected, this group will be eligible to have indicators added to objects in the group.
+
+Exit Vehicle on Path End:
+If selected, npcs will exit the vehicle they are in, if any, when they complete the scripted path.  This is ignored if no scripted path exists.  This is only used for cars, not helicopters.
+
+Coop Spawn:
+If selected, this attack group will only spawn if the player is in co-op mode.</Description>
+								<Flag>Drop Off</Flag>
+								<Flag>Spawn Hidden</Flag>
+								<Flag>Enable Indicators</Flag>
+								<Flag>Exit Vehicle on Path End</Flag>
+								<Flag>Coop Spawn</Flag>
+								</Element>
+							</Element>
+						<Max_Children>4</Max_Children>
+						<Min_Children>1</Min_Children>
+						<Num_Display_Rows>4</Num_Display_Rows>
+						</Element>
+					</Element>
+				<Max_Children>16</Max_Children>
+				<Min_Children>1</Min_Children>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Start_Conversation</Name>
+				<Type>String</Type>
+				<Display_Name>Start Conversation</Display_Name>
+				<Required>false</Required>
+				</Element>
+			<Element>
+				<Name>Complete_Line</Name>
+				<Type>Reference</Type>
+				<Display_Name>Complete Line</Display_Name>
+				<Required>false</Required>
+				<Reference>
+					<File>audio_line_tags.xtbl</File>
+					<Type>Audio_line.Name</Type>
+					<OpenSeparate>False</OpenSeparate>
+					</Reference>
+				</Element>
+			<Element>
+				<Name>Damage_Reaction_Lines</Name>
+				<Type>Grid</Type>
+				<Display_Name>Damage Reaction Lines</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Damage_Reaction_Line</Name>
+					<Type>Element</Type>
+					<Display_Name>Damage Reaction Line</Display_Name>
+					<Element>
+						<Name>Line_Name</Name>
+						<Type>Reference</Type>
+						<Display_Name>Line Name</Display_Name>
+						<Reference>
+							<File>audio_line_tags.xtbl</File>
+							<Type>Audio_line.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			</Element>
+		<Max_Children>8</Max_Children>
+		<Min_Children>1</Min_Children>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Element>
+		<Name>Force_Load_Zones</Name>
+		<Type>Element</Type>
+		<Display_Name>Force Load Zones</Display_Name>
+		<Description>This is used if you need the player to be able to see a long distance.  You can specify the zones to load.  This is only available for the LUA side of Guardian Angel.  This should be used with great caution and only after discussing with a programmer.</Description>
+		<Required>false</Required>
+		<Element>
+			<Name>Zone_Groups</Name>
+			<Type>Grid</Type>
+			<Display_Name>Zone Groups</Display_Name>
+			<Description>This is a collection of groups.  Each group is 7 exterior zones, 1 optional interior, and a name for the group.  This entire group will then be loaded through lua based on the group name.</Description>
+			<Element>
+				<Name>Zone_Group</Name>
+				<Type>Element</Type>
+				<Display_Name>Zone Group</Display_Name>
+				<Element>
+					<Name>Group_Name</Name>
+					<Type>String</Type>
+					<Display_Name>Group Name</Display_Name>
+					<Description>This is the name that will be used to identify the group in LUA.  This name is passed to guardian_angel_start_zone_pinning to force load the desired set of zones.</Description>
+					<Unique>true</Unique>
+					</Element>
+				<Element>
+					<Name>Zone_Interior_Info</Name>
+					<Type>Element</Type>
+					<Display_Name>Zone Interior Information</Display_Name>
+					<Description>This is the interior zone to load, if necessary.  (Should only rarely if ever be used)</Description>
+					<Required>false</Required>
+					<Element>
+						<Name>Interior_Zone_Id</Name>
+						<Type>Int</Type>
+						<Display_Name>Interior Zone Id</Display_Name>
+						<Description>The id of the interior zone to load.</Description>
+						<Unique>true</Unique>
+						<Default>0</Default>
+						</Element>
+					</Element>
+				<Element>
+					<Name>Exterior_Zones</Name>
+					<Type>Grid</Type>
+					<Display_Name>Exterior Zones</Display_Name>
+					<Description>The list of exterior zones that should be loaded.</Description>
+					<Element>
+						<Name>Exterior_Zone</Name>
+						<Type>Element</Type>
+						<Display_Name>Exterior Zone</Display_Name>
+						<Element>
+							<Name>Exterior_Zone_Id</Name>
+							<Type>Int</Type>
+							<Display_Name>Exterior Zone Id</Display_Name>
+							<Description>The zone id used to identify the zone that should be loaded.  7 zones need to be chosen.  They should be logically connected, based on where the player will be when these zones are forced loaded.  The player should always be stationary when the forced zone loading is going on.</Description>
+							<Unique>true</Unique>
+							<Default>0</Default>
+							</Element>
+						</Element>
+					<Max_Children>7</Max_Children>
+					<Min_Children>7</Min_Children>
+					<Num_Display_Rows>7</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Max_Children>3</Max_Children>
+			<Min_Children>0</Min_Children>
+			<Num_Display_Rows>3</Num_Display_Rows>
+			</Element>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Entries</Name>
+		</Category>
+	</EntryCategories>
+</root>

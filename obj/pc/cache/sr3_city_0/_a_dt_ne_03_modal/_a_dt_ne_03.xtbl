@@ -1,0 +1,458 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_DT_NE_03</Name>
+		<_Editor>
+			<Category>Activity</Category>
+			</_Editor>
+		<Start_Location>Disabled</Start_Location>
+		<Cash_Award>2000</Cash_Award>
+		<Props_Award>2000</Props_Award>
+		<Levels>
+			<Level>
+				<Police_Notoriety>1</Police_Notoriety>
+				<Coop_Police_Notoriety>1</Coop_Police_Notoriety>
+				<Gang_Notoriety>5</Gang_Notoriety>
+				<Coop_Gang_Notoriety>5</Coop_Gang_Notoriety>
+				<Notoriety_Vehicle_Count>4</Notoriety_Vehicle_Count>
+				<Coop_Notoriety_Vehicle_Count>4</Coop_Notoriety_Vehicle_Count>
+				<Deal_Use_Count>5</Deal_Use_Count>
+				<Starting_Nav>start</Starting_Nav>
+				<Dealer_Type>npc_bum</Dealer_Type>
+				<Vehicle_Type>car_2dr_compact04</Vehicle_Type>
+				<Gang>Luchadores</Gang>
+				<Deals>
+					<Deal>
+						<Deal_Nav>deal 001</Deal_Nav>
+						<Buyer_Spawn>buyer 001</Buyer_Spawn>
+						<Buyer_Type>npc_ped_youngmale02_mb</Buyer_Type>
+						</Deal>
+					<Deal>
+						<Deal_Nav>deal 002</Deal_Nav>
+						<Buyer_Spawn>buyer 002</Buyer_Spawn>
+						<Buyer_Type>npc_ped_bizman06_mb</Buyer_Type>
+						</Deal>
+					<Deal>
+						<Deal_Nav>deal 003</Deal_Nav>
+						<Buyer_Spawn>buyer 003</Buyer_Spawn>
+						<Buyer_Type>npc_ped_biker03_mw</Buyer_Type>
+						<Offroad_Start>offroad_03</Offroad_Start>
+						</Deal>
+					<Deal>
+						<Deal_Nav>deal 004</Deal_Nav>
+						<Buyer_Spawn>buyer 004</Buyer_Spawn>
+						<Buyer_Type>npc_ped_youngmale05_mw</Buyer_Type>
+						</Deal>
+					<Deal>
+						<Deal_Nav>deal 005</Deal_Nav>
+						<Buyer_Spawn>buyer 005</Buyer_Spawn>
+						<Buyer_Type>npc_ped_bizwoman01_fw</Buyer_Type>
+						</Deal>
+					</Deals>
+				<Level_Complications>
+					<Level_Complication>
+						<Complication_Name>buyer_flee_shooting</Complication_Name>
+						<Complication_Chance>.15</Complication_Chance>
+						</Level_Complication>
+					<Level_Complication>
+						<Complication_Name>buyer_flee</Complication_Name>
+						<Complication_Chance>.25</Complication_Chance>
+						</Level_Complication>
+					<Level_Complication>
+						<Complication_Name>police_sting_3</Complication_Name>
+						<Complication_Chance>.35</Complication_Chance>
+						</Level_Complication>
+					<Level_Complication>
+						<Complication_Name>buyer_flee_shooting</Complication_Name>
+						<Complication_Chance>.2</Complication_Chance>
+						</Level_Complication>
+					</Level_Complications>
+				<Weapons>
+					<Weapon>
+						<Weapon_Specific>Pistol-Police</Weapon_Specific>
+						<Weapon_Ammo>-1</Weapon_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Specific>Shotgun-Police</Weapon_Specific>
+						<Weapon_Ammo>45</Weapon_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Specific>Explosive-RocketLauncher</Weapon_Specific>
+						<Weapon_Ammo>11</Weapon_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Specific>SMG-Storm</Weapon_Specific>
+						<Weapon_Ammo>500</Weapon_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Specific>Rifle-Gang</Weapon_Specific>
+						<Weapon_Ammo>150</Weapon_Ammo>
+						</Weapon>
+					<Weapon>
+						<Weapon_Specific>grenade</Weapon_Specific>
+						<Weapon_Ammo>9</Weapon_Ammo>
+						</Weapon>
+					</Weapons>
+				<Cash_Award>6000</Cash_Award>
+				<Props_Award>600</Props_Award>
+				<Ending_Nav>start</Ending_Nav>
+				<Max_complications>4</Max_complications>
+				<Chase_Heli_Notoriety_Interval>0.0</Chase_Heli_Notoriety_Interval>
+				<Conversations>
+					<Conversation_Name>_A_DT_NE_03_Activity_Start_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_Drive_1st_Stop_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_Drive_2nd_Stop_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_Drive_3rd_Stop_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_Drive_4th_Stop_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_Drive_Last_Stop_BF</Conversation_Name>
+					<Conversation_Name>_A_DT_NE_03_End_BF</Conversation_Name>
+					</Conversations>
+				</Level>
+			</Levels>
+		<Dealer_Type>npc_Zimos</Dealer_Type>
+		<Gang>Morningstar</Gang>
+		<Vehicle_Type>car_4dr_luxury06</Vehicle_Type>
+		<Vehicle_Health>25000</Vehicle_Health>
+		<End_Warp_Sidewalk>True</End_Warp_Sidewalk>
+		<Warp_Location>local_start</Warp_Location>
+		<Second_Warp_Location>remote_start</Second_Warp_Location>
+		<Explored_at_start>True</Explored_at_start>
+		<Vehicle_Override_Speed_MPH>60</Vehicle_Override_Speed_MPH>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Explored_at_start</Name>
+		<Type>Selection</Type>
+		<Description>whether activity is explored when first enabled</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Dealer_Type</Name>
+		<Type>Reference</Type>
+		<Display_Name>Dealer Type</Display_Name>
+		<Reference>
+			<File>character.xtbl</File>
+			<Type>Character.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Gang</Name>
+		<Type>Reference</Type>
+		<Reference>
+			<File>teams.xtbl</File>
+			<Type>Team.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Vehicle_Type</Name>
+		<Type>Reference</Type>
+		<Display_Name>Vehicle</Display_Name>
+		<Reference>
+			<File>vehicles.xtbl</File>
+			<Type>Vehicle.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Vehicle_Variant</Name>
+		<Type>Reference</Type>
+		<Display_Name>Vehicle Variant</Display_Name>
+		<Required>false</Required>
+		<Reference>
+			<File>variants\vehicles\car_2dr_muscle01.xtbl</File>
+			<Type>Vehicle.Variants.Variant.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Vehicle_Health</Name>
+		<Type>Int</Type>
+		<Display_Name>Vehicle Health</Display_Name>
+		<Default>100</Default>
+		</Element>
+	<Element>
+		<Name>Vehicle_Override_Speed_MPH</Name>
+		<Type>Float</Type>
+		<Required>false</Required>
+		<Default>40</Default>
+		<MinValue>0</MinValue>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Default>1</Default>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Cash Award</Display_Name>
+				<Default>2000</Default>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Props Award</Display_Name>
+				<Default>2000</Default>
+				</Element>
+			<Element>
+				<Name>Police_Notoriety</Name>
+				<Type>Int</Type>
+				<Display_Name>Police Notoriety</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Coop_Police_Notoriety</Name>
+				<Type>Int</Type>
+				<Display_Name>Coop Police Notoriety</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Gang_Notoriety</Name>
+				<Type>Int</Type>
+				<Display_Name>Gang Notoriety</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Coop_Gang_Notoriety</Name>
+				<Type>Int</Type>
+				<Display_Name>Coop Gang Notoriety</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Notoriety_Vehicle_Count</Name>
+				<Type>Int</Type>
+				<Display_Name>Notoriety Vehicle Count</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Coop_Notoriety_Vehicle_Count</Name>
+				<Type>Int</Type>
+				<Display_Name>Coop Notoriety Vehicle Count</Display_Name>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Deal_Use_Count</Name>
+				<Type>Int</Type>
+				<Display_Name>Deal Use Count</Display_Name>
+				<Description>Number of deals to use this level</Description>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Starting_Nav</Name>
+				<Type>String</Type>
+				<Display_Name>Starting Nav</Display_Name>
+				</Element>
+			<Element>
+				<Name>Starting_Road_Pos</Name>
+				<Type>String</Type>
+				<Display_Name>OffRoad Pos</Display_Name>
+				<Required>false</Required>
+				</Element>
+			<Element>
+				<Name>Ending_Nav</Name>
+				<Type>String</Type>
+				</Element>
+			<Element>
+				<Name>Max_complications</Name>
+				<Type>Int</Type>
+				<Default>1</Default>
+				</Element>
+			<Element>
+				<Name>Deals</Name>
+				<Type>List</Type>
+				<Element>
+					<Name>Deal</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Deal_Nav</Name>
+						<Type>String</Type>
+						<Display_Name>Deal Nav</Display_Name>
+						</Element>
+					<Element>
+						<Name>Offroad_Start</Name>
+						<Type>String</Type>
+						<Display_Name>Offroad Start</Display_Name>
+						<Required>false</Required>
+						</Element>
+					<Element>
+						<Name>Buyer_Spawn</Name>
+						<Type>String</Type>
+						<Display_Name>Buyer Spawn</Display_Name>
+						</Element>
+					<Element>
+						<Name>Buyer_Type</Name>
+						<Type>Reference</Type>
+						<Reference>
+							<File>character.xtbl</File>
+							<Type>Character.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Vehicle_Spawn</Name>
+						<Type>String</Type>
+						<Required>false</Required>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Level_Complications</Name>
+				<Type>List</Type>
+				<Display_Name>Level Complications</Display_Name>
+				<Element>
+					<Name>Level_Complication</Name>
+					<Type>Element</Type>
+					<Display_Name>Level Complication</Display_Name>
+					<Element>
+						<Name>Complication_Name</Name>
+						<Type>Selection</Type>
+						<Display_Name>Complication Name</Display_Name>
+						<Default>none</Default>
+						<Choice>none</Choice>
+						<Choice>buyer_flee</Choice>
+						<Choice>buyer_flee_shooting</Choice>
+						<Choice>buyer_flee_vehicle</Choice>
+						<Choice>police_sting_1</Choice>
+						<Choice>police_sting_2</Choice>
+						<Choice>police_sting_3</Choice>
+						</Element>
+					<Element>
+						<Name>Complication_Chance</Name>
+						<Type>Float</Type>
+						<Display_Name>Complication Chance</Display_Name>
+						<Default>0.0</Default>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Weapons</Name>
+				<Type>List</Type>
+				<Element>
+					<Name>Weapon</Name>
+					<Type>Element</Type>
+					<Element>
+						<Name>Weapon_Class</Name>
+						<Type>Reference</Type>
+						<Display_Name>Weapon Class</Display_Name>
+						<Description>Currently not used</Description>
+						<Required>false</Required>
+						<Reference>
+							<File>weapon_class.xtbl</File>
+							<Type>Weapon_Class.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Weapon_Specific</Name>
+						<Type>Reference</Type>
+						<Display_Name>Weapon Specific</Display_Name>
+						<Reference>
+							<File>weapons.xtbl</File>
+							<Type>Weapon.Name</Type>
+							<OpenSeparate>False</OpenSeparate>
+							</Reference>
+						</Element>
+					<Element>
+						<Name>Weapon_Ammo</Name>
+						<Type>Int</Type>
+						<Display_Name>Weapon Ammo</Display_Name>
+						<Default>60</Default>
+						</Element>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			<Element>
+				<Name>Chase_Heli_Notoriety_Interval</Name>
+				<Type>Float</Type>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Conversations</Name>
+				<Type>Grid</Type>
+				<Element>
+					<Name>Conversation_Name</Name>
+					<Type>Reference</Type>
+					<Reference>
+						<File>voice_conversations.xtbl</File>
+						<Type>NewEntity.Name</Type>
+						<OpenSeparate>False</OpenSeparate>
+						</Reference>
+					</Element>
+				<Num_Display_Rows>8</Num_Display_Rows>
+				</Element>
+			</Element>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Activity</Name>
+		</Category>
+	</EntryCategories>
+</root>

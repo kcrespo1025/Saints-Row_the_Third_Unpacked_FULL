@@ -1,0 +1,762 @@
+<root>
+<Table>
+	<Activity>
+		<Name>_A_HA_NW_03</Name>
+		<_Editor>
+			<Category>Activity</Category>
+			</_Editor>
+		<Start_Location>Disabled</Start_Location>
+		<Levels>
+			<Level>
+				<Cash_Award>6000</Cash_Award>
+				<Props_Award>600</Props_Award>
+				<Dispatcher_Persona>SP_PIERCE</Dispatcher_Persona>
+				<Heli_Health_Multiplier>5.0</Heli_Health_Multiplier>
+				<Friendly_Fire_Mult>0.2</Friendly_Fire_Mult>
+				<Objectives_Needed>1</Objectives_Needed>
+				<Minimum_Spawn_Distance>96</Minimum_Spawn_Distance>
+				<Maximum_Spawn_Distance>160</Maximum_Spawn_Distance>
+				<Time_For_Level>300</Time_For_Level>
+				<Use_Timer>False</Use_Timer>
+				<Share_Heli>False</Share_Heli>
+				<Start_Conversation>_A_HA_NW_03_Activity_Start</Start_Conversation>
+				</Level>
+			</Levels>
+		<Dispatcher_Persona>Kinzie</Dispatcher_Persona>
+		<Primary_Heli_Spawn_Location>_a_ha_nw03_heli_spawn 001</Primary_Heli_Spawn_Location>
+		<Player_Helicopter_Type>heli_fighter_02</Player_Helicopter_Type>
+		<Enemy_Helicopter_Type>heli_fighter_01</Enemy_Helicopter_Type>
+		<Convoy_Level_Info></Convoy_Level_Info>
+		<Vehicles_destroy_objectives>
+			<Vehicle_destroy_level_info></Vehicle_destroy_level_info>
+			</Vehicles_destroy_objectives>
+		<Protect_target_objective>
+			<Protect_Level_info>
+				<Level_info>
+					<Level_number>1</Level_number>
+					<Protected_car_type>car_4dr_standard03</Protected_car_type>
+					<Protected_driver>npc_Kinzie</Protected_driver>
+					<Enemy_car_type>Suv_4dr_07</Enemy_car_type>
+					<Enemy_driver>npc_deckers_male_soldier</Enemy_driver>
+					<Time_for_objective>0.0</Time_for_objective>
+					<Time_between_spawns>10</Time_between_spawns>
+					<Min_npcs_in_car>2</Min_npcs_in_car>
+					<Max_npcs_in_car>2</Max_npcs_in_car>
+					<Chance_of_rocket_launcher>.20</Chance_of_rocket_launcher>
+					<Pathes>0.0<Path>
+							<Navpoints>
+								<Navpoint>
+									<Navpoint_name>car_spawn</Navpoint_name>
+									<Road_navpoint_name>car_spawn</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>None</Attack_helicopter_target>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 001</Navpoint_name>
+									<Road_navpoint_name>stop 001</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>Van</Attack_helicopter_target>
+									<Stop_Begin_Line>HA_NW03_Houses_Stop_Ahead</Stop_Begin_Line>
+									<Stop_Complete_Line>HA_NW03_Houses_Stop_Complete</Stop_Complete_Line>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 002</Navpoint_name>
+									<Road_navpoint_name>stop 002</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Npc_to_approach>NPC_stop_02</Npc_to_approach>
+									<Attack_helicopter_target>None</Attack_helicopter_target>
+									<Stop_Begin_Conversation>_A_HA_NW_03_Stop_For_Gas</Stop_Begin_Conversation>
+									<Stop_Complete_Conversation>_A_HA_NW_03_Leaving_Gas</Stop_Complete_Conversation>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 003</Navpoint_name>
+									<Road_navpoint_name>stop 003</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>Player</Attack_helicopter_target>
+									<Stop_Begin_Conversation>_A_HA_NW_03_Club_Stop</Stop_Begin_Conversation>
+									<Stop_Complete_Line>HA_NW03_Club_Stop_Complete</Stop_Complete_Line>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 004</Navpoint_name>
+									<Road_navpoint_name>stop 004</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>Van</Attack_helicopter_target>
+									<Stop_Begin_Line>HA_NW03_Warehouse_Arrive</Stop_Begin_Line>
+									<Stop_Complete_Line>HA_NW03_Warehouse_Complete</Stop_Complete_Line>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 005</Navpoint_name>
+									<Road_navpoint_name>stop 005</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>Player</Attack_helicopter_target>
+									<Stop_Begin_Conversation>_A_HA_NW_03_Apt_Stop_Arrive</Stop_Begin_Conversation>
+									<Stop_Complete_Conversation>_A_HA_NW_03_Apt_Stop_Done</Stop_Complete_Conversation>
+									</Navpoint>
+								<Navpoint>
+									<Navpoint_name>stop 006</Navpoint_name>
+									<Road_navpoint_name>stop 006</Road_navpoint_name>
+									<Helicopter_attack>False</Helicopter_attack>
+									<Attack_helicopter_target>None</Attack_helicopter_target>
+									<Stop_Begin_Conversation>_A_HA_NW_03_Last_Stop_Ahead</Stop_Begin_Conversation>
+									<Stop_Complete_Conversation>_A_HA_NW_03_Last_Stop_Done</Stop_Complete_Conversation>
+									</Navpoint>
+								</Navpoints>
+							</Path>
+						</Pathes>
+					<Speed_override>30</Speed_override>
+					<Vehicle_hit_points>27500</Vehicle_hit_points>
+					<Enemy_car_variant>decker</Enemy_car_variant>
+					<Protected_car_variant>zimos</Protected_car_variant>
+					<Time_between_spawns_coop>8</Time_between_spawns_coop>
+					<Release_Enemy_Distance>250</Release_Enemy_Distance>
+					</Level_info>
+				</Protect_Level_info>
+			</Protect_target_objective>
+		<Aircraft_destroy_objectives>
+			<Vehicle_destroy_level_info></Vehicle_destroy_level_info>
+			</Aircraft_destroy_objectives>
+		<Scripted_gang_fight_objective>
+			<Level_infos></Level_infos>
+			</Scripted_gang_fight_objective>
+		<Secondary_Heli_Spawn_Location>_a_ha_nw03_heli_spawn 002</Secondary_Heli_Spawn_Location>
+		<End_Warp_Sidewalk>True</End_Warp_Sidewalk>
+		<Player_Helicopter_Variant>saints</Player_Helicopter_Variant>
+		<Explored_at_start>True</Explored_at_start>
+		<Enemy_Gang>Deckers</Enemy_Gang>
+		</Activity>
+	</Table>
+
+<TableTemplates>
+	</TableTemplates>
+
+<TableDescription>
+	<Name>Activity</Name>
+	<Type>TableDescription</Type>
+	<Element>
+		<Name>Name</Name>
+		<Type>String</Type>
+		</Element>
+	<Element>
+		<Name>Start_Location</Name>
+		<Type>Selection</Type>
+		<Display_Name>Start Location</Display_Name>
+		<Default>Disabled</Default>
+		<Choice>Enabled</Choice>
+		<Choice>Disabled</Choice>
+		</Element>
+	<Element>
+		<Name>Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Warp Location</Display_Name>
+		<Description>Where the player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Second_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote Warp Location</Display_Name>
+		<Description>Where the co-op player will be teleported to when the activity starts.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>End Warp Location</Display_Name>
+		<Description>Where the player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Remote_End_Warp_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Remote End Warp Location</Display_Name>
+		<Description>Where the remote player will be warped when the activity ends.</Description>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>End_Warp_Sidewalk</Name>
+		<Type>Selection</Type>
+		<Display_Name>End Warp to Sidewalk</Display_Name>
+		<Description>Whether the players should be warped to the closest sidewalk at the activity end.</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Explored_at_start</Name>
+		<Type>Selection</Type>
+		<Description>whether activity is explored when first enabled</Description>
+		<Default>False</Default>
+		<Choice>True</Choice>
+		<Choice>False</Choice>
+		</Element>
+	<Element>
+		<Name>Dispatcher_Persona</Name>
+		<Type>String</Type>
+		<Display_Name>Dispatcher Persona</Display_Name>
+		</Element>
+	<Element>
+		<Name>Enemy_Gang</Name>
+		<Type>Reference</Type>
+		<Reference>
+			<File>teams.xtbl</File>
+			<Type>Team.Name</Type>
+			<OpenSeparate>False</OpenSeparate>
+			</Reference>
+		</Element>
+	<Element>
+		<Name>Primary_Heli_Spawn_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Primary Heli Spawn Location</Display_Name>
+		</Element>
+	<Element>
+		<Name>Secondary_Heli_Spawn_Location</Name>
+		<Type>String</Type>
+		<Display_Name>Secondary Heli Spawn Location</Display_Name>
+		</Element>
+	<Element>
+		<Name>Player_Helicopter_Type</Name>
+		<Type>String</Type>
+		<Display_Name>Player Helicopter Type</Display_Name>
+		</Element>
+	<Element>
+		<Name>Player_Helicopter_Variant</Name>
+		<Type>String</Type>
+		<Display_Name>Player Helicopter Variant</Display_Name>
+		<Required>false</Required>
+		</Element>
+	<Element>
+		<Name>Enemy_Helicopter_Type</Name>
+		<Type>String</Type>
+		<Display_Name>Enemy Helicopter Type</Display_Name>
+		</Element>
+	<Element>
+		<Name>Levels</Name>
+		<Type>Grid</Type>
+		<Element>
+			<Name>Level</Name>
+			<Type>Element</Type>
+			<Element>
+				<Name>Cash_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Money</Display_Name>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Props_Award</Name>
+				<Type>Int</Type>
+				<Display_Name>Respect</Display_Name>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Heli_Health_Multiplier</Name>
+				<Type>Float</Type>
+				<Display_Name>Heli Health Multiplier</Display_Name>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Friendly_Fire_Mult</Name>
+				<Type>Float</Type>
+				<Display_Name>Friendly Fire Mult</Display_Name>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Objectives_Needed</Name>
+				<Type>Int</Type>
+				<Display_Name>Objectives Needed</Display_Name>
+				<Default>0</Default>
+				</Element>
+			<Element>
+				<Name>Minimum_Spawn_Distance</Name>
+				<Type>Float</Type>
+				<Display_Name>Minimum Spawn Distance</Display_Name>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Maximum_Spawn_Distance</Name>
+				<Type>Float</Type>
+				<Display_Name>Maximum Spawn Distance</Display_Name>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Time_For_Level</Name>
+				<Type>Float</Type>
+				<Display_Name>Time For Level</Display_Name>
+				<Default>0.0</Default>
+				</Element>
+			<Element>
+				<Name>Use_Timer</Name>
+				<Type>Selection</Type>
+				<Display_Name>Use Timer</Display_Name>
+				<Default>False</Default>
+				<Choice>True</Choice>
+				<Choice>False</Choice>
+				</Element>
+			<Element>
+				<Name>Share_Heli</Name>
+				<Type>Selection</Type>
+				<Display_Name>Share Heli</Display_Name>
+				<Default>False</Default>
+				<Choice>True</Choice>
+				<Choice>False</Choice>
+				</Element>
+			<Element>
+				<Name>Start_Conversation</Name>
+				<Type>String</Type>
+				<Display_Name>Start Conversation</Display_Name>
+				<Required>false</Required>
+				</Element>
+			</Element>
+		<Num_Display_Rows>8</Num_Display_Rows>
+		</Element>
+	<Element>
+		<Name>Protect_target_objective</Name>
+		<Type>Element</Type>
+		<Display_Name>Protect target objective</Display_Name>
+		<Element>
+			<Name>Start_Line</Name>
+			<Type>String</Type>
+			<Display_Name>Start Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>End_Line</Name>
+			<Type>String</Type>
+			<Display_Name>End Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Help_Text</Name>
+			<Type>String</Type>
+			<Display_Name>Help Text</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Protect_Level_info</Name>
+			<Type>Grid</Type>
+			<Display_Name>Protect Level info</Display_Name>
+			<Element>
+				<Name>Level_info</Name>
+				<Type>Element</Type>
+				<Display_Name>Level info</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Level_number</Name>
+					<Type>Int</Type>
+					<Display_Name>Level number</Display_Name>
+					<Default>0</Default>
+					<MinValue>0</MinValue>
+					</Element>
+				<Element>
+					<Name>Protected_car_type</Name>
+					<Type>String</Type>
+					<Display_Name>Protected car type</Display_Name>
+					</Element>
+				<Element>
+					<Name>Protected_car_variant</Name>
+					<Type>String</Type>
+					<Display_Name>Protected car variant</Display_Name>
+					<Required>false</Required>
+					</Element>
+				<Element>
+					<Name>Protected_driver</Name>
+					<Type>String</Type>
+					<Display_Name>Protected driver</Display_Name>
+					</Element>
+				<Element>
+					<Name>Enemy_car_type</Name>
+					<Type>String</Type>
+					<Display_Name>Enemy car type</Display_Name>
+					</Element>
+				<Element>
+					<Name>Enemy_car_variant</Name>
+					<Type>String</Type>
+					<Display_Name>Enemy car variant</Display_Name>
+					<Required>false</Required>
+					</Element>
+				<Element>
+					<Name>Enemy_driver</Name>
+					<Type>String</Type>
+					<Display_Name>Enemy driver</Display_Name>
+					</Element>
+				<Element>
+					<Name>Time_for_objective</Name>
+					<Type>Float</Type>
+					<Display_Name>Time for objective</Display_Name>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Time_between_spawns</Name>
+					<Type>Float</Type>
+					<Display_Name>Time between spawns</Display_Name>
+					<Description>(In seconds)</Description>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Time_between_spawns_coop</Name>
+					<Type>Float</Type>
+					<Display_Name>Time between spawns (co-op)</Display_Name>
+					<Description>(In seconds)</Description>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Min_npcs_in_car</Name>
+					<Type>Int</Type>
+					<Display_Name>Min npcs in car</Display_Name>
+					<Default>1</Default>
+					<MinValue>1</MinValue>
+					</Element>
+				<Element>
+					<Name>Max_npcs_in_car</Name>
+					<Type>Int</Type>
+					<Display_Name>Max npcs in car</Display_Name>
+					<Default>0</Default>
+					</Element>
+				<Element>
+					<Name>Chance_of_rocket_launcher</Name>
+					<Type>Float</Type>
+					<Display_Name>Chance of rocket launcher</Display_Name>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Pathes</Name>
+					<Type>Grid</Type>
+					<Display_Name>Paths</Display_Name>
+					<Default>0.0</Default>
+					<Element>
+						<Name>Path</Name>
+						<Type>Element</Type>
+						<Required>false</Required>
+						<Element>
+							<Name>Navpoints</Name>
+							<Type>Grid</Type>
+							<Element>
+								<Name>Navpoint</Name>
+								<Type>Element</Type>
+								<Required>false</Required>
+								<Element>
+									<Name>Navpoint_name</Name>
+									<Type>String</Type>
+									<Display_Name>Navpoint name</Display_Name>
+									</Element>
+								<Element>
+									<Name>Road_navpoint_name</Name>
+									<Type>String</Type>
+									</Element>
+								<Element>
+									<Name>Npc_to_approach</Name>
+									<Type>String</Type>
+									<Display_Name>NPC to approach</Display_Name>
+									<Required>false</Required>
+									</Element>
+								<Element>
+									<Name>Helicopter_attack</Name>
+									<Type>Selection</Type>
+									<Display_Name>Helicopter attack</Display_Name>
+									<Default>False</Default>
+									<Choice>True</Choice>
+									<Choice>False</Choice>
+									</Element>
+								<Element>
+									<Name>Audio_line_to_play</Name>
+									<Type>Reference</Type>
+									<Display_Name>Audio line to play</Display_Name>
+									<Required>false</Required>
+									<Reference>
+										<File>audio_line_tags.xtbl</File>
+										<Type>Audio_line.Name</Type>
+										<OpenSeparate>False</OpenSeparate>
+										</Reference>
+									</Element>
+								<Element>
+									<Name>Attack_helicopter_target</Name>
+									<Type>Selection</Type>
+									<Display_Name>Attack helicopter target</Display_Name>
+									<Default>None</Default>
+									<Choice>None</Choice>
+									<Choice>Van</Choice>
+									<Choice>Player</Choice>
+									</Element>
+								<Element>
+									<Name>Stop_Begin_Conversation</Name>
+									<Type>String</Type>
+									<Display_Name>Stop Begin Conversation</Display_Name>
+									<Required>false</Required>
+									</Element>
+								<Element>
+									<Name>Stop_Begin_Line</Name>
+									<Type>Reference</Type>
+									<Display_Name>Stop Begin Line</Display_Name>
+									<Required>false</Required>
+									<Reference>
+										<File>audio_line_tags.xtbl</File>
+										<Type>Audio_line.Name</Type>
+										<OpenSeparate>False</OpenSeparate>
+										</Reference>
+									</Element>
+								<Element>
+									<Name>Stop_Complete_Conversation</Name>
+									<Type>String</Type>
+									<Display_Name>Stop Complete Conversation</Display_Name>
+									<Required>false</Required>
+									</Element>
+								<Element>
+									<Name>Stop_Complete_Line</Name>
+									<Type>Reference</Type>
+									<Display_Name>Stop Complete Line</Display_Name>
+									<Required>false</Required>
+									<Reference>
+										<File>audio_line_tags.xtbl</File>
+										<Type>Audio_line.Name</Type>
+										<OpenSeparate>False</OpenSeparate>
+										</Reference>
+									</Element>
+								</Element>
+							<Num_Display_Rows>8</Num_Display_Rows>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				<Element>
+					<Name>Speed_override</Name>
+					<Type>Float</Type>
+					<Display_Name>Speed override</Display_Name>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Vehicle_hit_points</Name>
+					<Type>Int</Type>
+					<Display_Name>Vehicle hit points</Display_Name>
+					<Default>30000</Default>
+					</Element>
+				<Element>
+					<Name>Release_Enemy_Distance</Name>
+					<Type>Float</Type>
+					<Display_Name>Release Enemy Distance</Display_Name>
+					<Default>0.0</Default>
+					</Element>
+				<Element>
+					<Name>Rescue_complication_chance</Name>
+					<Type>Float</Type>
+					<Required>false</Required>
+					<Default>0.0</Default>
+					</Element>
+				</Element>
+			<Num_Display_Rows>8</Num_Display_Rows>
+			</Element>
+		</Element>
+	<Element>
+		<Name>Vehicles_destroy_objectives</Name>
+		<Type>Element</Type>
+		<Display_Name>Vehicles destroy objectives</Display_Name>
+		<Element>
+			<Name>Start_Line</Name>
+			<Type>String</Type>
+			<Display_Name>Start Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>End_Line</Name>
+			<Type>String</Type>
+			<Display_Name>End Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Help_Text</Name>
+			<Type>String</Type>
+			<Display_Name>Help Text</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Vehicle_destroy_level_info</Name>
+			<Type>Grid</Type>
+			<Display_Name>Vehicle destroy level info</Display_Name>
+			<Element>
+				<Name>Level_info</Name>
+				<Type>Element</Type>
+				<Display_Name>Level info</Display_Name>
+				<Element>
+					<Name>Level_number</Name>
+					<Type>Int</Type>
+					<Display_Name>Level number</Display_Name>
+					<Default>0</Default>
+					</Element>
+				<Element>
+					<Name>Cars_to_use</Name>
+					<Type>Grid</Type>
+					<Display_Name>Cars to use</Display_Name>
+					<Element>
+						<Name>Cars</Name>
+						<Type>Element</Type>
+						<Element>
+							<Name>Car_type</Name>
+							<Type>String</Type>
+							<Display_Name>Car type</Display_Name>
+							</Element>
+						<Element>
+							<Name>Car_variant</Name>
+							<Type>String</Type>
+							<Display_Name>Car variant</Display_Name>
+							<Required>false</Required>
+							</Element>
+						<Element>
+							<Name>Occupants</Name>
+							<Type>String</Type>
+							</Element>
+						<Element>
+							<Name>Number_of_Occupants</Name>
+							<Type>Int</Type>
+							<Display_Name>Number of Occupants</Display_Name>
+							<Default>0</Default>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				<Element>
+					<Name>Paths_to_use</Name>
+					<Type>Grid</Type>
+					<Display_Name>Paths to use</Display_Name>
+					<Element>
+						<Name>Paths</Name>
+						<Type>Element</Type>
+						<Element>
+							<Name>Path_name</Name>
+							<Type>String</Type>
+							<Display_Name>Path name</Display_Name>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Num_Display_Rows>8</Num_Display_Rows>
+			</Element>
+		</Element>
+	<Element>
+		<Name>Aircraft_destroy_objectives</Name>
+		<Type>Element</Type>
+		<Display_Name>Aircraft destroy objectives</Display_Name>
+		<Element>
+			<Name>Start_Line</Name>
+			<Type>String</Type>
+			<Display_Name>Start Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>End_Line</Name>
+			<Type>String</Type>
+			<Display_Name>End Line</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Help_Text</Name>
+			<Type>String</Type>
+			<Display_Name>Help Text</Display_Name>
+			<Required>false</Required>
+			</Element>
+		<Element>
+			<Name>Vehicle_destroy_level_info</Name>
+			<Type>Grid</Type>
+			<Display_Name>Vehicle destroy level info</Display_Name>
+			<Element>
+				<Name>Level_info</Name>
+				<Type>Element</Type>
+				<Display_Name>Level info</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Level_number</Name>
+					<Type>String</Type>
+					<Display_Name>Level number</Display_Name>
+					</Element>
+				<Element>
+					<Name>Cars_to_use</Name>
+					<Type>Grid</Type>
+					<Display_Name>Cars to use</Display_Name>
+					<Element>
+						<Name>Cars</Name>
+						<Type>Element</Type>
+						<Element>
+							<Name>Car_type</Name>
+							<Type>String</Type>
+							<Display_Name>Car type</Display_Name>
+							</Element>
+						<Element>
+							<Name>Car_variant</Name>
+							<Type>String</Type>
+							<Display_Name>Car variant</Display_Name>
+							<Required>false</Required>
+							</Element>
+						<Element>
+							<Name>Occupants</Name>
+							<Type>String</Type>
+							</Element>
+						<Element>
+							<Name>Number_of_Occupants</Name>
+							<Type>Int</Type>
+							<Display_Name>Number of Occupants</Display_Name>
+							<Default>0</Default>
+							</Element>
+						<Element>
+							<Name>Aircraft_path</Name>
+							<Type>String</Type>
+							<Display_Name>Aircraft path</Display_Name>
+							<Default>0</Default>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Num_Display_Rows>8</Num_Display_Rows>
+			</Element>
+		</Element>
+	<Element>
+		<Name>Scripted_gang_fight_objective</Name>
+		<Type>Element</Type>
+		<Display_Name>Scripted gang fight objective</Display_Name>
+		<Element>
+			<Name>Level_infos</Name>
+			<Type>Grid</Type>
+			<Display_Name>Level infos</Display_Name>
+			<Element>
+				<Name>Level_info</Name>
+				<Type>Element</Type>
+				<Display_Name>Level info</Display_Name>
+				<Required>false</Required>
+				<Element>
+					<Name>Level_number</Name>
+					<Type>Int</Type>
+					<Display_Name>Level number</Display_Name>
+					<Default>0</Default>
+					</Element>
+				<Element>
+					<Name>Location_infos</Name>
+					<Type>Grid</Type>
+					<Display_Name>Location infos</Display_Name>
+					<Element>
+						<Name>Location_info</Name>
+						<Type>Element</Type>
+						<Display_Name>Location info</Display_Name>
+						<Element>
+							<Name>Enemy_gang</Name>
+							<Type>String</Type>
+							<Display_Name>Enemy gang</Display_Name>
+							</Element>
+						<Element>
+							<Name>Saints_gang</Name>
+							<Type>String</Type>
+							<Display_Name>Saints gang</Display_Name>
+							</Element>
+						</Element>
+					<Num_Display_Rows>8</Num_Display_Rows>
+					</Element>
+				</Element>
+			<Num_Display_Rows>8</Num_Display_Rows>
+			</Element>
+		</Element>
+	<Single_Line_XML>False</Single_Line_XML>
+	</TableDescription>
+
+<EntryCategories>
+	<Category>
+		<Name>Activity</Name>
+		</Category>
+	</EntryCategories>
+</root>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="sr3_city~f_a_ga_nw_01`.czh_pc">sr3_city~f_a_ga_nw_01`.czh_pc</entry>
+  <entry name="sr3_city~f_a_ga_nw_01`.czn_pc">sr3_city~f_a_ga_nw_01`.czn_pc</entry>
+  <entry name="plym_ga_aim_01a.anim_pc">plym_ga_aim_01a.anim_pc</entry>
+  <entry name="plym_ga_aim_01b.anim_pc">plym_ga_aim_01b.anim_pc</entry>
+  <entry name="plym_ga_aim_01c.anim_pc">plym_ga_aim_01c.anim_pc</entry>
+  <entry name="plym_ga_aim_01d.anim_pc">plym_ga_aim_01d.anim_pc</entry>
+  <entry name="plym_ga_snipe_start.anim_pc">plym_ga_snipe_start.anim_pc</entry>
+  <entry name="mad_grdang_exit.anim_pc">mad_grdang_exit.anim_pc</entry>
+  <entry name="plym_ga_snipe_rload.anim_pc">plym_ga_snipe_rload.anim_pc</entry>
+</streams>

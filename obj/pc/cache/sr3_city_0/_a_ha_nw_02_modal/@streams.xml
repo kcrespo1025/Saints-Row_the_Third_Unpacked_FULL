@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<streams endian="Little" compressed="True" condensed="True">
+  <entry name="_a_ha_nw_02.xtbl">_a_ha_nw_02.xtbl</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_bf.ctdg_pc">_a_ha_nw_02_1st_stop_done_bf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_bm.ctdg_pc">_a_ha_nw_02_1st_stop_done_bm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_hf.ctdg_pc">_a_ha_nw_02_1st_stop_done_hf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_wf.ctdg_pc">_a_ha_nw_02_1st_stop_done_wf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_wm.ctdg_pc">_a_ha_nw_02_1st_stop_done_wm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_wma.ctdg_pc">_a_ha_nw_02_1st_stop_done_wma.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_1st_stop_done_z.ctdg_pc">_a_ha_nw_02_1st_stop_done_z.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_bf.ctdg_pc">_a_ha_nw_02_activity_start_bf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_bm.ctdg_pc">_a_ha_nw_02_activity_start_bm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_hf.ctdg_pc">_a_ha_nw_02_activity_start_hf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_wf.ctdg_pc">_a_ha_nw_02_activity_start_wf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_wm.ctdg_pc">_a_ha_nw_02_activity_start_wm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_wma.ctdg_pc">_a_ha_nw_02_activity_start_wma.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_activity_start_z.ctdg_pc">_a_ha_nw_02_activity_start_z.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_bf.ctdg_pc">_a_ha_nw_02_last_stop_done_bf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_bm.ctdg_pc">_a_ha_nw_02_last_stop_done_bm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_hf.ctdg_pc">_a_ha_nw_02_last_stop_done_hf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_wf.ctdg_pc">_a_ha_nw_02_last_stop_done_wf.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_wm.ctdg_pc">_a_ha_nw_02_last_stop_done_wm.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_wma.ctdg_pc">_a_ha_nw_02_last_stop_done_wma.ctdg_pc</entry>
+  <entry name="_a_ha_nw_02_last_stop_done_z.ctdg_pc">_a_ha_nw_02_last_stop_done_z.ctdg_pc</entry>
+</streams>

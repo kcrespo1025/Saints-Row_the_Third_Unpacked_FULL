@@ -1,31 +1,36 @@
 ﻿Saints Row: The Third preservation inventory
-Generated UTC: 2026-08-09T13:00:00.6075222Z
+Generated after complete VPP extraction.
 
-No .nstr2_pc files found in original installation or extracted output.
-Mesh OBJ export not completed: no compatible open-source exporter found in available Gibbed release.
+Compiled files: 125000
+Compiled bytes: 15625729408
+OBJ files: 0
+VPP archives completed: 38/38
+No .nstr2_pc files were present in the source installation.
 
+Extension`tCount`tBytes
 .anim_pc`t25862`t267335828
 .png`t17748`t2591309071
-.xml`t17058`t13026801
-.cvbm_pc`t9636`t1122745
+.xml`t17057`t13025492
 .gvbm_pc`t9636`t1266108176
-.str2_pc`t4581`t1913607226
+.cvbm_pc`t9636`t1122745
+.str2_pc`t6393`t6006336667
 .clmesh_pc`t4232`t11065572
 .glmesh_pc`t3991`t86593256
 .cmorph_pc`t2947`t259081676
 .cpeg_pc`t2891`t879977
 .gpeg_pc`t2839`t1494460944
-.gcmesh_pc`t2594`t230067264
 .ccmesh_pc`t2594`t5169262
+.gcmesh_pc`t2594`t230067264
 .xtbl`t1797`t75903910
+.bnk_pc`t1610`t2714021266
 .rig_pc`t1604`t4007982
-.bnk_pc`t1335`t1323031954
 .cefct_pc`t991`t14401940
 .matlib_pc`t912`t1636784
 .ctdg_pc`t888`t77544
 .vint_doc`t882`t2624469
 .fxo_pc_dx11`t847`t24489464
 .fxo_pc`t844`t11157420
+.asm_pc`t805`t20956590
 .lua`t749`t11050645
 .cvtf_pc`t516`t6674466
 .mbnk_pc`t494`t1440424
@@ -41,33 +46,17 @@ Mesh OBJ export not completed: no compatible open-source exporter found in avail
 .csmesh_pc`t141`t160044
 .gsmesh_pc`t141`t2572380
 .vint_xdoc`t104`t3179931
+.czn_pc`t93`t5830552
 .czh_pc`t93`t177804
 .gzn_pc`t93`t3078184
-.czn_pc`t93`t5830552
-.asm_pc`t69`t3437926
 .dat`t15`t44117
 .lightmult_pc`t12`t5256
 .vf3_pc`t6`t157080
 .vad_pc`t5`t31264
-.grid_pc`t3`t1177
-.csrt_pc`t2`t6352
+.grid_pc`t4`t26900
 .fxo`t2`t5172
-.gsrt_pc`t2`t79184
 .vint_proj`t2`t40623
+.gsrt_pc`t2`t79184
+.csrt_pc`t2`t6352
 .gvcomp_pc`t1`t2418904
 .cvcomp_pc`t1`t51665
-.tga`t1`t921644
-
-OBJ export prototype:
-- Tool: D:\testSR3_to_www\tools\sr3_mesh_to_obj.py
-- Standard paired ccmesh/gcmesh pairs exported: 1,645
-- Unsupported packed/variant layouts: 949
-- OBJ output: D:\SR3_extracted\obj
-- Mesh manifest: D:\SR3_extracted\obj\mesh_export_manifest.csv
-- OBJ topology validation: 1,645 files checked, 0 invalid index bounds.
-- Updated metadata-driven export: 2,456 of 2,594 meshes exported.
-- Remaining unsupported variants: 138, mostly multi-element/custom accessory layouts.
-- OBJ topology validation: 2,456 files checked, 0 invalid index bounds.
-- Tail-layout fallback added for meshes whose vertex buffer has variable trailing metadata.
-- Updated export: 2,491 of 2,594 meshes exported.
-- Remaining unsupported variants: 103; no invalid OBJ index bounds detected.

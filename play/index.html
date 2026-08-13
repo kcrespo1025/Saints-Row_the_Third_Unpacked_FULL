@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SR3 City Walk</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:system-ui,Segoe UI,Arial,sans-serif}
+  canvas{display:block}
+  #hint{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;background:rgba(10,12,18,.72);padding:22px 30px;border-radius:12px;text-align:center;font-size:15px;line-height:1.9;cursor:pointer;z-index:10;border:1px solid rgba(255,255,255,.15);user-select:none}
+  #hint b{color:#ffd766}
+  #cross{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff;border-radius:50%;opacity:.85;pointer-events:none;z-index:5}
+  #title{position:fixed;top:12px;left:50%;transform:translateX(-50%);color:#fff;text-shadow:0 1px 4px #000;font-size:13px;letter-spacing:.5px;z-index:6;pointer-events:none;opacity:.9}
+  #fps{position:fixed;bottom:10px;right:12px;color:#cfd;font-size:12px;z-index:6;pointer-events:none;opacity:.7}
+</style>
+</head>
+<body>
+<div id="hint">Click to start walking<br><b>WASD</b> move &nbsp;&nbsp;<b>Shift</b> run &nbsp;&nbsp;<b>Space</b> jump<br>Mouse to look &nbsp;&nbsp;Esc to release cursor</div>
+<div id="cross"></div>
+<div id="title">SR3 city block - walkaround (converted meshes)</div>
+<div id="fps"></div>
+<script src="three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

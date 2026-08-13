@@ -1,0 +1,16 @@
+newmtl mat_0
+map_Kd cement_common01_d.png
+newmtl mat_1
+map_Kd trim_artdeco01_d.png
+newmtl mat_2
+map_Kd new_glass_d.png
+newmtl mat_3
+map_Kd new_glass_r.png
+newmtl mat_4
+map_Kd windows_skyscraper01_tod2.png
+newmtl mat_5
+map_Kd windows_skyscraper_noise.png
+newmtl mat_6
+map_Kd quadboloid_casino.png
+newmtl mat_7
+map_Kd 

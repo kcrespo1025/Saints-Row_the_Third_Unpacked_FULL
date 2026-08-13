@@ -1,0 +1,11 @@
+.vscode/
+out/
+play/models/textures/*.png
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+.env
+.DS_Store
+thumbs.db

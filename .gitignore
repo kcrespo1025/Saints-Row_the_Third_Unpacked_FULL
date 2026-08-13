@@ -1,6 +1,7 @@
-.vscode/
+ .vscode/
 out/
-play/models/textures/*.png
+# keep play/models/textures/*.png tracked for deployment
+!play/models/textures/*.png
 __pycache__/
 *.pyc
 *.pyo
